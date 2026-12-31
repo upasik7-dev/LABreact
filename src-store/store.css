@@ -1,0 +1,9 @@
+.about .fbb,.fb .fbb{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.about button{min-height:40px}
+button.donate{background:#d9a4411f;border:1.5px solid #d9a441;color:inherit;font-weight:600}
+.fb{width:min(440px,92vw);max-height:90vh;overflow:auto}
+.fb select,.fb textarea{width:100%;box-sizing:border-box;margin:4px 0;font:inherit;font-size:16px;border-radius:8px;padding:8px}
+html.native body{padding-top:var(--safe-area-inset-top,env(safe-area-inset-top,0px))}
+html.native body::before{content:'';position:fixed;left:0;right:0;top:0;height:var(--safe-area-inset-top,env(safe-area-inset-top,0px));background:#0b1222;z-index:60}
+html.native .labgrid #stage{top:var(--safe-area-inset-top,env(safe-area-inset-top,0px))}
+select{max-width:100%}

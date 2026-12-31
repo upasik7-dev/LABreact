@@ -71,6 +71,14 @@ const CLASSES = [
 ];
 
 const CLASS_ATOMS = f => {
+  if (f.includes('·')) {
+    const t = {};
+    f.split('·').forEach((x, i) => {
+      const m = i && /^(\d+)(.*)$/.exec(x), a = CLASS_ATOMS(m ? m[2] : x);
+      for (const e in a) t[e] = (t[e] || 0) + a[e] * (m ? Number(m[1]) : 1);
+    });
+    return t;
+  }
   const s = [{}];
   for (const [, el, n, o, c, m] of f.matchAll(/([A-Z][a-z]?)(\d*)|([(\[])|([)\]])(\d*)/g)) {
     const t = s.at(-1);

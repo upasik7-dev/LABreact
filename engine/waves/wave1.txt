@@ -1,0 +1,421 @@
+S+NaOH|heat|3S + 6NaOH → 2Na2S + Na2SO3 + 3H2O|color|Сера растворяется в горячей щёлочи
+HNO3k+S|heat|S + 6HNO3k → H2SO4 + 6NO2↑ + 2H2O|gas|Сера окисляется, выделяется бурый газ
+H2SO4k+S|heat|S + 2H2SO4k → 3SO2↑ + 2H2O|gas|Выделяется SO2 с резким запахом
+Hg+S||Hg + S → HgS↓|solid|Ртуть связывается серой
+H2S+O2|heat|2H2S + 3O2 → 2SO2↑ + 2H2O|gas|Сероводород горит
+H2S+SO2||2H2S + SO2 → 3S↓ + 2H2O|solid|Выпадает жёлтая сера
+Cl2+H2S||H2S + Cl2 → S↓ + 2HCl|solid|Раствор мутнеет от серы
+Br2+H2S||H2S + Br2 → S↓ + 2HBr|solid|Бромная вода обесцвечивается, выпадает сера
+H2S+I2||H2S + I2 → S↓ + 2HI|solid|Иод обесцвечивается, выпадает сера
+CuSO4+H2S||H2S + CuSO4 → CuS↓ + H2SO4|solid|Чёрный осадок CuS
+H2S+Pb(NO3)2||H2S + Pb(NO3)2 → PbS↓ + 2HNO3|solid|Чёрный осадок PbS
+AgNO3+H2S||H2S + 2AgNO3 → Ag2S↓ + 2HNO3|solid|Чёрный осадок Ag2S
+FeCl3+H2S||H2S + 2FeCl3 → S↓ + 2FeCl2 + 2HCl|solid|Раствор светлеет, выпадает сера
+HCl+Na2S||Na2S + 2HCl → 2NaCl + H2S↑|gas|Запах сероводорода
+H2SO4+Na2S||Na2S + H2SO4 → Na2SO4 + H2S↑|gas|Запах сероводорода
+FeCl3+Na2S||3Na2S + 2FeCl3 → 2FeS↓ + S↓ + 6NaCl|solid|Чёрный осадок и сера
+Al2(SO4)3+H2O+Na2S||Al2(SO4)3 + 3Na2S + 6H2O → 2Al(OH)3↓ + 3H2S↑ + 3Na2SO4|gas|Совместный гидролиз
+H2SO4+Na2SO3||Na2SO3 + H2SO4 → Na2SO4 + SO2↑ + H2O|gas|Выделяется SO2
+H2O+I2+Na2SO3||Na2SO3 + I2 + H2O → Na2SO4 + 2HI|color|Иод обесцвечивается
+H2SO4+KMnO4+Na2SO3||5Na2SO3 + 2KMnO4 + 3H2SO4 → 5Na2SO4 + 2MnSO4 + K2SO4 + 3H2O|color|Раствор обесцвечивается
+S+Na2SO3|heat|Na2SO3 + S → Na2S2O3|color|Образуется тиосульфат
+HCl+Na2S2O3||Na2S2O3 + 2HCl → 2NaCl + S↓ + SO2↑ + H2O|gas|Муть серы и запах SO2
+H2SO4+Na2S2O3||Na2S2O3 + H2SO4 → Na2SO4 + S↓ + SO2↑ + H2O|gas|Муть серы и запах SO2
+I2+Na2S2O3||2Na2S2O3 + I2 → Na2S4O6 + 2NaI|color|Иод обесцвечивается
+H2O+KMnO4+SO2||5SO2 + 2KMnO4 + 2H2O → K2SO4 + 2MnSO4 + 2H2SO4|color|Фиолетовый раствор обесцвечивается
+Br2+H2O+SO2||SO2 + Br2 + 2H2O → H2SO4 + 2HBr|color|Бромная вода обесцвечивается
+Cl2+H2O+SO2||Cl2 + SO2 + 2H2O → H2SO4 + 2HCl|color|Хлор поглощается
+Cl2+H2O+Na2SO3||Cl2 + Na2SO3 + H2O → Na2SO4 + 2HCl|color|Хлор поглощается
+Cu+H2SO4k|heat|Cu + 2H2SO4k → CuSO4 + SO2↑ + 2H2O|gas|Медь растворяется, раствор голубеет
+C+H2SO4k|heat|C + 2H2SO4k → CO2↑ + 2SO2↑ + 2H2O|gas|Уголь окисляется
+H2SO4k+NaCl|heat|NaCl + H2SO4k → NaHSO4 + HCl↑|gas|Выделяется хлороводород
+H2SO4k+KI||8KI + 9H2SO4k → 8KHSO4 + 4I2 + H2S↑ + 4H2O|gas|Бурый иод и запах H2S
+H2SO4k+HI||8HI + H2SO4k → 4I2 + H2S↑ + 4H2O|gas|Бурый иод и запах H2S
+H2SO4k+HBr||2HBr + H2SO4k → Br2 + SO2↑ + 2H2O|gas|Бурый бром и запах SO2
+H2SO4k+Zn|heat|Zn + 2H2SO4k → ZnSO4 + SO2↑ + 2H2O|gas|Выделяется SO2
+Ag+H2SO4k|heat|2Ag + 2H2SO4k → Ag2SO4 + SO2↑ + 2H2O|gas|Серебро растворяется
+Fe+H2SO4k|heat|2Fe + 6H2SO4k → Fe2(SO4)3 + 3SO2↑ + 6H2O|gas|При нагревании железо растворяется
+Al+H2SO4k|heat|2Al + 6H2SO4k → Al2(SO4)3 + 3SO2↑ + 6H2O|gas|При нагревании алюминий растворяется
+C12H22O11+H2SO4k||C12H22O11 → 12C↓ + 11H2O|solid|Сахар чернеет и обугливается
+H2SO4k+HCOOH|heat|HCOOH → CO↑ + H2O|gas|Муравьиная кислота обезвоживается
+H2SO4k+HOOC-COOH|heat|HOOC-COOH → CO↑ + CO2↑ + H2O|gas|Щавелевая кислота разлагается
+H2SO4k+NaNO3|heat|NaNO3 + H2SO4k → NaHSO4 + HNO3↑|gas|Выделяются пары азотной кислоты
+CaF2+H2SO4k|heat|CaF2 + H2SO4k → CaSO4↓ + 2HF↑|gas|Выделяется плавиковая кислота (ядовита)
+Na2SO3|heat|4Na2SO3 → 3Na2SO4 + Na2S|color|Сульфит диспропорционирует
+FeS+O2|heat|4FeS + 7O2 → 2Fe2O3 + 4SO2↑|gas|Обжиг сульфида
+FeS2+O2|heat|4FeS2 + 11O2 → 2Fe2O3 + 8SO2↑|gas|Обжиг пирита
+O2+ZnS|heat|2ZnS + 3O2 → 2ZnO + 2SO2↑|gas|Обжиг сульфида
+HCl+ZnS||ZnS + 2HCl → ZnCl2 + H2S↑|gas|Запах сероводорода
+O2+PbS|heat|2PbS + 3O2 → 2PbO + 2SO2↑|gas|Обжиг сульфида
+H2O2+PbS||4H2O2 + PbS → PbSO4↓ + 4H2O|solid|Чёрный осадок светлеет
+Ag+H2S+O2||4Ag + 2H2S + O2 → 2Ag2S↓ + 2H2O|solid|Серебро темнеет
+HNO3+Zn||4Zn + 10HNO3 → 4Zn(NO3)2 + NH4NO3 + 3H2O|color|Цинк растворяется
+HNO3+Mg||4Mg + 10HNO3 → 4Mg(NO3)2 + NH4NO3 + 3H2O|color|Магний растворяется
+Fe+HNO3||Fe + 4HNO3 → Fe(NO3)3 + NO↑ + 2H2O|gas|Железо растворяется
+Al+HNO3||Al + 4HNO3 → Al(NO3)3 + NO↑ + 2H2O|gas|Алюминий растворяется
+HNO3+Pb||3Pb + 8HNO3 → 3Pb(NO3)2 + 2NO↑ + 4H2O|gas|Свинец растворяется
+Cu+HNO3k||Cu + 4HNO3k → Cu(NO3)2 + 2NO2↑ + 2H2O|gas|Бурый газ, раствор зелёно-голубой
+Ag+HNO3k||Ag + 2HNO3k → AgNO3 + NO2↑ + H2O|gas|Бурый газ
+HNO3k+Zn||Zn + 4HNO3k → Zn(NO3)2 + 2NO2↑ + 2H2O|gas|Бурый газ
+Fe+HNO3k|heat|Fe + 6HNO3k → Fe(NO3)3 + 3NO2↑ + 3H2O|gas|На холоде железо пассивируется, при нагревании растворяется
+C+HNO3k|heat|C + 4HNO3k → CO2↑ + 4NO2↑ + 2H2O|gas|Бурый газ
+HNO3k+P|heat|P + 5HNO3k → H3PO4 + 5NO2↑ + H2O|gas|Бурый газ
+HNO3k+Hg||Hg + 4HNO3k → Hg(NO3)2 + 2NO2↑ + 2H2O|gas|Бурый газ
+HNO3k+I2|heat|I2 + 10HNO3k → 2HIO3 + 10NO2↑ + 4H2O|gas|Иод окисляется
+HNO3k+Sn|heat|Sn + 4HNO3k → H2SnO3↓ + 4NO2↑ + H2O|gas|Белый осадок оловянной кислоты
+Au+HClk+HNO3k||Au + HNO3k + 4HClk → H[AuCl4] + NO↑ + 2H2O|gas|Золото растворяется в царской водке
+HNO3k|heat|4HNO3k → 4NO2↑ + O2↑ + 2H2O|gas|Кислота желтеет и выделяет бурый газ
+HNO3|uv|4HNO3 → 4NO2↑ + O2↑ + 2H2O|gas|На свету кислота разлагается
+FeO+HNO3||3FeO + 10HNO3 → 3Fe(NO3)3 + NO↑ + 5H2O|gas|Оксид растворяется
+N2+O2|heat|N2 + O2 → 2NO↑|gas|В электрической дуге образуется NO
+H2O+NO2||3NO2 + H2O → 2HNO3 + NO↑|gas|Бурый газ реагирует с водой
+NaOH+NO2||2NO2 + 2NaOH → NaNO2 + NaNO3 + H2O|color|Бурый газ поглощается
+H2O+NO2+O2||4NO2 + O2 + 2H2O → 4HNO3|color|Бурый газ поглощается
+H2O+N2O5||N2O5 + H2O → 2HNO3|color|Образуется азотная кислота
+NH4NO3|heat|NH4NO3 → N2O↑ + 2H2O|gas|Выделяется веселящий газ
+NH4NO2|heat|NH4NO2 → N2↑ + 2H2O|gas|Выделяется азот
+(NH4)2CO3|heat|(NH4)2CO3 → 2NH3↑ + CO2↑ + H2O|gas|Соль улетучивается
+NH4HCO3|heat|NH4HCO3 → NH3↑ + CO2↑ + H2O|gas|Соль улетучивается
+Ca(HCO3)2|heat|Ca(HCO3)2 → CaCO3↓ + CO2↑ + H2O|gas|Раствор мутнеет
+H2O+NH3||NH3 + H2O → NH3·H2O|color|Аммиак растворяется
+H3PO4+NH3||2NH3 + H3PO4 → (NH4)2HPO4|color|Образуется аммофос
+H2O+AlCl3+NH3||AlCl3 + 3NH3 + 3H2O → Al(OH)3↓ + 3NH4Cl|solid|Белый студенистый осадок
+H2O+FeCl3+NH3||FeCl3 + 3NH3 + 3H2O → Fe(OH)3↓ + 3NH4Cl|solid|Бурый осадок
+Al2(SO4)3+H2O+NH3||Al2(SO4)3 + 6NH3 + 6H2O → 2Al(OH)3↓ + 3(NH4)2SO4|solid|Белый осадок не растворяется в избытке
+H2O+NH3+ZnSO4||ZnSO4 + 2NH3 + 2H2O → Zn(OH)2↓ + (NH4)2SO4|solid|Белый осадок
+NH3+Zn(OH)2||Zn(OH)2 + 4NH3 → [Zn(NH3)4](OH)2|color|Осадок растворяется в избытке аммиака
+Cu(OH)2+NH3||Cu(OH)2 + 4NH3 → [Cu(NH3)4](OH)2|color|Ярко-синий раствор
+Ag2O+H2O+NH3||Ag2O + 4NH3 + H2O → 2[Ag(NH3)2]OH|color|Осадок растворяется
+Ni(OH)2+NH3||Ni(OH)2 + 6NH3 → [Ni(NH3)6](OH)2|color|Раствор синеет
+Ca(OH)2+NH4Cl|heat|2NH4Cl + Ca(OH)2 → CaCl2 + 2NH3↑ + 2H2O|gas|Лабораторный способ получения аммиака
+CuO+NH3|heat|2NH3 + 3CuO → N2↑ + 3Cu↓ + 3H2O|gas|Чёрный оксид краснеет
+NH4Cl+NaNO2|heat|NaNO2 + NH4Cl → N2↑ + NaCl + 2H2O|gas|Выделяется азот
+Mg+NH4Cl||Mg + 2NH4Cl → MgCl2 + 2NH3↑ + H2↑|gas|Выделяются водород и аммиак
+Mg3N2+H2O||Mg3N2 + 6H2O → 3Mg(OH)2↓ + 2NH3↑|gas|Нитрид гидролизуется
+H2O+Li3N||Li3N + 3H2O → 3LiOH + NH3↑|gas|Нитрид гидролизуется
+Ca3P2+H2O||Ca3P2 + 6H2O → 3Ca(OH)2 + 2PH3↑|gas|Выделяется фосфин (ядовит)
+O2+PH3|heat|2PH3 + 4O2 → P2O5 + 3H2O|color|Фосфин горит
+H2SO4+KMnO4+KNO2||5KNO2 + 2KMnO4 + 3H2SO4 → 5KNO3 + 2MnSO4 + K2SO4 + 3H2O|color|Раствор обесцвечивается
+H2SO4+KI+NaNO2||2NaNO2 + 2KI + 2H2SO4 → I2 + 2NO↑ + Na2SO4 + K2SO4 + 2H2O|gas|Выделяется бурый иод
+H2SO4+NaNO2||2NaNO2 + H2SO4 → Na2SO4 + 2HNO2|color|Образуется неустойчивая азотистая кислота
+HNO2||3HNO2 → HNO3 + 2NO↑ + H2O|gas|Азотистая кислота диспропорционирует
+HNO2+NaOH||HNO2 + NaOH → NaNO2 + H2O|color|Нейтрализация
+FeSO4+H2SO4+NaNO3||6FeSO4 + 2NaNO3 + 4H2SO4 → 3Fe2(SO4)3 + 2NO↑ + Na2SO4 + 4H2O|gas|Реакция на нитрат-ион
+N2H4+O2|heat|N2H4 + O2 → N2↑ + 2H2O|gas|Гидразин горит
+NaOH+P2O5||P2O5 + 6NaOH → 2Na3PO4 + 3H2O|color|Образуется фосфат
+NaH2PO4+NaOH||NaH2PO4 + NaOH → Na2HPO4 + H2O|color|Вторая ступень нейтрализации
+Na2HPO4+NaOH||Na2HPO4 + NaOH → Na3PO4 + H2O|color|Третья ступень нейтрализации
+H3PO4|heat|2H3PO4 → H4P2O7 + H2O|color|Образуется дифосфорная кислота
+H2O+HPO3||HPO3 + H2O → H3PO4|color|Метафосфорная кислота присоединяет воду
+Ca3(PO4)2+H2SO4||Ca3(PO4)2 + 3H2SO4 → 3CaSO4↓ + 2H3PO4|solid|Получение фосфорной кислоты
+C+Ca3(PO4)2+SiO2|heat|2Ca3(PO4)2 + 6SiO2 + 10C → P4↑ + 6CaSiO3 + 10CO↑|gas|Получение фосфора
+H2O+NaOH+P||4P + 3NaOH + 3H2O → PH3↑ + 3NaH2PO2|gas|Выделяется фосфин (ядовит)
+H2O+NaOH+Si||Si + 2NaOH + H2O → Na2SiO3 + 2H2↑|gas|Кремний растворяется в щёлочи
+NaOH+SiO2|heat|SiO2 + 2NaOH → Na2SiO3 + H2O|color|Сплавление
+CaO+SiO2|heat|SiO2 + CaO → CaSiO3|color|Образуется силикат
+Na2CO3+SiO2|heat|SiO2 + Na2CO3 → Na2SiO3 + CO2↑|gas|Сплавление, выделяется газ
+HF+SiO2||SiO2 + 4HF → SiF4↑ + 2H2O|gas|Травление стекла
+C+SiO2|heat|SiO2 + 2C → Si + 2CO↑|gas|Получение кремния
+HCl+Na2SiO3||Na2SiO3 + 2HCl → 2NaCl + H2SiO3↓|solid|Студенистый осадок кремниевой кислоты
+CO2+H2O+Na2SiO3||Na2SiO3 + CO2 + H2O → Na2CO3 + H2SiO3↓|solid|Раствор мутнеет, студенистый осадок
+H2SiO3|heat|H2SiO3 → SiO2 + H2O↑|gas|Кислота обезвоживается
+HCl+Mg2Si||Mg2Si + 4HCl → 2MgCl2 + SiH4↑|gas|Выделяется силан, самовоспламеняется
+O2+SiH4||SiH4 + 2O2 → SiO2 + 2H2O|color|Силан горит
+CaCO3+SiO2|heat|CaCO3 + SiO2 → CaSiO3 + CO2↑|gas|Выделяется газ
+C+CaO|heat|CaO + 3C → CaC2 + CO↑|gas|Получение карбида кальция
+C+H2O|heat|C + H2O → CO↑ + H2↑|gas|Водяной газ
+CO+H2O|heat|CO + H2O → CO2↑ + H2↑|gas|Конверсия угарного газа
+CO+NaOH|heat|CO + NaOH → HCOONa|color|Образуется формиат натрия
+CO2+NH3|heat|CO2 + 2NH3 → CO(NH2)2 + H2O|color|Синтез мочевины
+CO+Fe3O4|heat|Fe3O4 + 4CO → 3Fe + 4CO2↑|gas|Восстановление железа
+C+Fe2O3|heat|2Fe2O3 + 3C → 4Fe + 3CO2↑|gas|Восстановление железа
+H2+WO3|heat|WO3 + 3H2 → W + 3H2O↑|gas|Получение вольфрама
+C+SnO2|heat|SnO2 + 2C → Sn + 2CO↑|gas|Получение олова
+C+PbO|heat|2PbO + C → 2Pb + CO2↑|gas|Получение свинца
+B2O3+H2O||B2O3 + 3H2O → 2H3BO3|color|Образуется борная кислота
+H3BO3|heat|4H3BO3 → H2B4O7 + 5H2O|color|Образуется тетраборная кислота
+HCl+H2O+Na2B4O7||Na2B4O7 + 2HCl + 5H2O → 4H3BO3 + 2NaCl|color|Выделяется борная кислота
+B+O2|heat|4B + 3O2 → 2B2O3|color|Бор сгорает
+Ca(OH)2+Na2CO3||Ca(OH)2 + Na2CO3 → CaCO3↓ + 2NaOH|solid|Каустификация соды
+Ca(OH)2+NaHCO3||2NaHCO3 + Ca(OH)2 → CaCO3↓ + Na2CO3 + 2H2O|solid|Выпадает осадок
+NaHCO3+NaOH||NaHCO3 + NaOH → Na2CO3 + H2O|color|Нейтрализация
+H2O+FeCl3+Na2CO3||2FeCl3 + 3Na2CO3 + 3H2O → 2Fe(OH)3↓ + 3CO2↑ + 6NaCl|gas|Бурый осадок и шипение
+H2O+AlCl3+Na2CO3||2AlCl3 + 3Na2CO3 + 3H2O → 2Al(OH)3↓ + 3CO2↑ + 6NaCl|gas|Белый осадок и шипение
+Al2(SO4)3+H2O+Na2CO3||Al2(SO4)3 + 3Na2CO3 + 3H2O → 2Al(OH)3↓ + 3CO2↑ + 3Na2SO4|gas|Белый осадок и шипение
+CuSO4+H2O+Na2CO3||2CuSO4 + 2Na2CO3 + H2O → (CuOH)2CO3↓ + CO2↑ + 2Na2SO4|gas|Голубовато-зелёный осадок
+H2CO3||H2CO3 → CO2↑ + H2O|gas|Угольная кислота разлагается
+H2CO3+NaOH||H2CO3 + 2NaOH → Na2CO3 + 2H2O|color|Нейтрализация
+H2O+O2+Cu+CO2||2Cu + O2 + CO2 + H2O → (CuOH)2CO3|color|Медь покрывается зелёным налётом
+(CuOH)2CO3|heat|(CuOH)2CO3 → 2CuO + CO2↑ + H2O|gas|Зелёный порошок чернеет
+HCl+(CuOH)2CO3||(CuOH)2CO3 + 4HCl → 2CuCl2 + CO2↑ + 3H2O|gas|Шипение, раствор зеленеет
+Ca(OH)2+Cl2||2Cl2 + 2Ca(OH)2 → CaCl2 + Ca(ClO)2 + 2H2O|color|Получение хлорной извести
+KOH+Cl2||Cl2 + 2KOH → KCl + KClO + H2O|color|На холоде образуется гипохлорит
+Br2+NaOH||Br2 + 2NaOH → NaBr + NaBrO + H2O|color|Бром обесцвечивается
+Br2+NaOH|heat|3Br2 + 6NaOH → 5NaBr + NaBrO3 + 3H2O|color|В горячей щёлочи образуется бромат
+I2+NaOH||I2 + 2NaOH → NaI + NaIO + H2O|color|Иод обесцвечивается
+Br2+H2O||Br2 + H2O → HBr + HBrO|color|Бромная вода
+Cl2+NH3||3Cl2 + 8NH3 → N2↑ + 6NH4Cl|gas|Белый дым хлорида аммония
+Cl2+H2O+I2||5Cl2 + I2 + 6H2O → 2HIO3 + 10HCl|color|Иод окисляется
+HCl+KClO3||KClO3 + 6HCl → KCl + 3Cl2↑ + 3H2O|gas|Выделяется хлор
+Ca(ClO)2+HCl||Ca(ClO)2 + 4HCl → CaCl2 + 2Cl2↑ + 2H2O|gas|Выделяется хлор
+HCl+NaClO||NaClO + 2HCl → NaCl + Cl2↑ + H2O|gas|Выделяется хлор
+H2SO4+KClO3+KI||KClO3 + 6KI + 3H2SO4 → KCl + 3I2 + 3K2SO4 + 3H2O|color|Выделяется бурый иод
+HClO|uv|2HClO → 2HCl + O2↑|gas|На свету выделяется кислород
+AgCl|uv|2AgCl → 2Ag↓ + Cl2↑|gas|Осадок темнеет на свету
+AgBr|uv|2AgBr → 2Ag↓ + Br2|solid|Осадок темнеет на свету
+HF+NaOH||HF + NaOH → NaF + H2O|color|Нейтрализация
+CaCO3+HF||CaCO3 + 2HF → CaF2↓ + CO2↑ + H2O|gas|Шипение и белый осадок
+HClO4+KOH||HClO4 + KOH → KClO4 + H2O|color|Нейтрализация
+HClO+NaOH||HClO + NaOH → NaClO + H2O|color|Нейтрализация
+HBr+HBrO3||5HBr + HBrO3 → 3Br2 + 3H2O|color|Выделяется бурый бром
+Cl2+FeCl2||2FeCl2 + Cl2 → 2FeCl3|color|Раствор желтеет
+Fe+FeCl3||2FeCl3 + Fe → 3FeCl2|color|Раствор светлеет
+FeCl3+SnCl2||2FeCl3 + SnCl2 → 2FeCl2 + SnCl4|color|Раствор светлеет
+H2O+O2+Fe(OH)2||4Fe(OH)2 + O2 + 2H2O → 4Fe(OH)3↓|solid|Белый осадок буреет на воздухе
+Fe3O4+HCl||Fe3O4 + 8HCl → FeCl2 + 2FeCl3 + 4H2O|color|Оксид растворяется
+H2O+Fe|heat|3Fe + 4H2O → Fe3O4 + 4H2↑|gas|Железо реагирует с паром
+FeSO4+H2SO4+KMnO4||10FeSO4 + 2KMnO4 + 8H2SO4 → 5Fe2(SO4)3 + 2MnSO4 + K2SO4 + 8H2O|color|Раствор обесцвечивается
+FeSO4+H2SO4+K2Cr2O7||6FeSO4 + K2Cr2O7 + 7H2SO4 → 3Fe2(SO4)3 + Cr2(SO4)3 + K2SO4 + 7H2O|color|Оранжевый раствор зеленеет
+FeSO4+H2O2+H2SO4||2FeSO4 + H2O2 + H2SO4 → Fe2(SO4)3 + 2H2O|color|Раствор желтеет
+Cr+O2|heat|4Cr + 3O2 → 2Cr2O3|color|Образуется зелёный оксид
+Cl2+Cr|heat|2Cr + 3Cl2 → 2CrCl3|color|Образуется хлорид хрома
+Cr+S|heat|2Cr + 3S → Cr2S3|color|Образуется сульфид
+Cr2O3+NaOH|heat|Cr2O3 + 2NaOH → 2NaCrO2 + H2O|color|Амфотерный оксид сплавляется со щёлочью
+Cr(OH)3+NaOH||Cr(OH)3 + NaOH → Na[Cr(OH)4]|color|Осадок растворяется, раствор зелёный
+Al+Cr2O3|heat|Cr2O3 + 2Al → Al2O3 + 2Cr|color|Алюминотермия
+HCl+Cr2O3||Cr2O3 + 6HCl → 2CrCl3 + 3H2O|color|Оксид медленно растворяется
+H2SO4+K2CrO4||2K2CrO4 + H2SO4 → K2Cr2O7 + K2SO4 + H2O|color|Жёлтый раствор становится оранжевым
+K2Cr2O7+KOH||K2Cr2O7 + 2KOH → 2K2CrO4 + H2O|color|Оранжевый раствор становится жёлтым
+HCl+K2Cr2O7|heat|K2Cr2O7 + 14HCl → 2CrCl3 + 3Cl2↑ + 2KCl + 7H2O|gas|Выделяется хлор
+H2SO4+H2S+K2Cr2O7||K2Cr2O7 + 3H2S + 4H2SO4 → Cr2(SO4)3 + 3S↓ + K2SO4 + 7H2O|solid|Раствор зеленеет, мутнеет от серы
+H2SO4+K2Cr2O7+KI||K2Cr2O7 + 6KI + 7H2SO4 → Cr2(SO4)3 + 3I2 + 4K2SO4 + 7H2O|color|Выделяется бурый иод
+BaCl2+K2CrO4||K2CrO4 + BaCl2 → BaCrO4↓ + 2KCl|solid|Жёлтый осадок
+AgNO3+K2CrO4||K2CrO4 + 2AgNO3 → Ag2CrO4↓ + 2KNO3|solid|Кирпично-красный осадок
+K2CrO4+Pb(NO3)2||K2CrO4 + Pb(NO3)2 → PbCrO4↓ + 2KNO3|solid|Жёлтый осадок
+CrO3+H2O||CrO3 + H2O → H2CrO4|color|Красный оксид растворяется
+CrO3+NaOH||CrO3 + 2NaOH → Na2CrO4 + H2O|color|Раствор желтеет
+CrCl3+H2O2+NaOH||2CrCl3 + 3H2O2 + 10NaOH → 2Na2CrO4 + 6NaCl + 8H2O|color|Раствор становится жёлтым
+HCl+KMnO4||2KMnO4 + 16HCl → 2KCl + 2MnCl2 + 5Cl2↑ + 8H2O|gas|Выделяется хлор
+H2O2+H2SO4+KMnO4||2KMnO4 + 5H2O2 + 3H2SO4 → 2MnSO4 + 5O2↑ + K2SO4 + 8H2O|gas|Раствор обесцвечивается, выделяется кислород
+KMnO4+KOH+Na2SO3||2KMnO4 + Na2SO3 + 2KOH → 2K2MnO4 + Na2SO4 + H2O|color|Раствор становится зелёным
+H2O+KMnO4+Na2SO3||2KMnO4 + 3Na2SO3 + H2O → 2MnO2↓ + 3Na2SO4 + 2KOH|solid|Бурый осадок
+H2S+H2SO4+KMnO4||2KMnO4 + 5H2S + 3H2SO4 → 2MnSO4 + 5S↓ + K2SO4 + 8H2O|solid|Раствор обесцвечивается, мутнеет
+H2SO4+KI+KMnO4||2KMnO4 + 10KI + 8H2SO4 → 2MnSO4 + 5I2 + 6K2SO4 + 8H2O|color|Выделяется бурый иод
+H2O+K2MnO4||3K2MnO4 + 2H2O → 2KMnO4 + MnO2↓ + 4KOH|solid|Зелёный раствор становится малиновым
+KClO3+KOH+MnO2||3MnO2 + 6KOH + KClO3 → 3K2MnO4 + KCl + 3H2O|color|Сплав зеленеет
+Al+MnO2|heat|3MnO2 + 4Al → 2Al2O3 + 3Mn|color|Алюминотермия
+HMnO4||4HMnO4 → 4MnO2↓ + 3O2↑ + 2H2O|gas|Кислота разлагается
+H2O+MnSO4+(NH4)2S2O8||2MnSO4 + 5(NH4)2S2O8 + 8H2O → 2HMnO4 + 5(NH4)2SO4 + 7H2SO4|color|Раствор становится малиновым
+Mn+O2|heat|3Mn + 2O2 → Mn3O4|color|Марганец сгорает
+H2O2|heat|2H2O2 → 2H2O + O2↑|gas|Пероксид разлагается
+H2O2+KI||H2O2 + 2KI → I2 + 2KOH|color|Раствор буреет
+Ag2O+H2O2||Ag2O + H2O2 → 2Ag↓ + H2O + O2↑|gas|Выделяется серебро и кислород
+H2O+Na2O2||2Na2O2 + 2H2O → 4NaOH + O2↑|gas|Выделяется кислород
+CO2+Na2O2||2Na2O2 + 2CO2 → 2Na2CO3 + O2↑|gas|Выделяется кислород
+H2O+KO2||4KO2 + 2H2O → 4KOH + 3O2↑|gas|Выделяется кислород
+CO2+KO2||4KO2 + 2CO2 → 2K2CO3 + 3O2↑|gas|Выделяется кислород
+H2SO4+BaO2||BaO2 + H2SO4 → BaSO4↓ + H2O2|solid|Белый осадок и пероксид водорода
+O2+BaO|heat|2BaO + O2 → 2BaO2|color|Образуется пероксид
+Na+Na2O2|heat|Na2O2 + 2Na → 2Na2O|color|Пероксид восстанавливается
+Na2O2+SO2||Na2O2 + SO2 → Na2SO4|color|Сернистый газ окисляется
+Al+H2O+KOH||2Al + 2KOH + 6H2O → 2K[Al(OH)4] + 3H2↑|gas|Алюминий растворяется в щёлочи
+H2O+KOH+Zn||Zn + 2KOH + 2H2O → K2[Zn(OH)4] + H2↑|gas|Цинк растворяется в щёлочи
+H2O+NaOH+ZnO||ZnO + 2NaOH + H2O → Na2[Zn(OH)4]|color|Оксид цинка растворяется
+H2O+NaOH+Sn||Sn + 2NaOH + 2H2O → Na2[Sn(OH)4] + H2↑|gas|Олово растворяется в щёлочи
+Al2O3+KOH|heat|Al2O3 + 2KOH → 2KAlO2 + H2O|color|Сплавление
+Al2O3+Na2CO3|heat|Al2O3 + Na2CO3 → 2NaAlO2 + CO2↑|gas|Сплавление, выделяется газ
+Al(OH)3+NaOH|heat|Al(OH)3 + NaOH → NaAlO2 + 2H2O|color|Сплавление
+HCl+Na[Al(OH)4]||Na[Al(OH)4] + HCl → Al(OH)3↓ + NaCl + H2O|solid|Выпадает белый осадок
+CO2+Na[Al(OH)4]||Na[Al(OH)4] + CO2 → Al(OH)3↓ + NaHCO3|solid|Выпадает белый осадок
+Al(NO3)3|heat|4Al(NO3)3 → 2Al2O3 + 12NO2↑ + 3O2↑|gas|Бурый газ
+Al2O3|electro|2Al2O3 → 4Al + 3O2↑|gas|Электролиз расплава
+Al+WO3|heat|WO3 + 2Al → Al2O3 + W|color|Алюминотермия
+Al+CuO|heat|2Al + 3CuO → Al2O3 + 3Cu|color|Алюминотермия
+Al+Fe3O4|heat|8Al + 3Fe3O4 → 4Al2O3 + 9Fe|color|Алюминотермия
+CuO+Mg|heat|Mg + CuO → MgO + Cu|color|Чёрный оксид краснеет
+Mg+SO2|heat|2Mg + SO2 → 2MgO + S↓|solid|Магний горит в сернистом газе
+H2O+Mg|heat|Mg + H2O → MgO + H2↑|gas|Магний реагирует с паром
+H2O+Zn|heat|Zn + H2O → ZnO + H2↑|gas|Цинк реагирует с паром
+CH4+H2O|heat|CH4 + H2O → CO↑ + 3H2↑|gas|Конверсия метана
+Na+NH3|heat|2Na + 2NH3 → 2NaNH2 + H2↑|gas|Образуется амид натрия
+H2O+Rb||2Rb + 2H2O → 2RbOH + H2↑|boom|Бурная реакция
+Cs+H2O||2Cs + 2H2O → 2CsOH + H2↑|boom|Взрывная реакция
+H2O+Sr||Sr + 2H2O → Sr(OH)2 + H2↑|gas|Металл реагирует с водой
+BeO+NaOH+H2O||BeO + 2NaOH + H2O → Na2[Be(OH)4]|color|Оксид бериллия растворяется
+Be(OH)2+NaOH||Be(OH)2 + 2NaOH → Na2[Be(OH)4]|color|Осадок растворяется
+Be(OH)2+HCl||Be(OH)2 + 2HCl → BeCl2 + 2H2O|color|Осадок растворяется
+CO2+Sr(OH)2||Sr(OH)2 + CO2 → SrCO3↓ + H2O|solid|Раствор мутнеет
+MgO+H2O||MgO + H2O → Mg(OH)2|color|Образуется гидроксид
+Mg(OH)2+NH4Cl|heat|Mg(OH)2 + 2NH4Cl → MgCl2 + 2NH3↑ + 2H2O|gas|Осадок растворяется, запах аммиака
+Zn(NO3)2|heat|2Zn(NO3)2 → 2ZnO + 4NO2↑ + O2↑|gas|Бурый газ
+HCl+Na2[Zn(OH)4]||Na2[Zn(OH)4] + 4HCl → ZnCl2 + 2NaCl + 4H2O|color|Раствор нейтрализуется
+CaC2+N2|heat|CaC2 + N2 → CaCN2 + C|color|Образуется цианамид кальция
+CaCN2+H2O||CaCN2 + 3H2O → CaCO3↓ + 2NH3↑|gas|Запах аммиака
+LiAlH4+H2O||LiAlH4 + 4H2O → LiOH + Al(OH)3↓ + 4H2↑|boom|Бурное выделение водорода
+Pb+O2|heat|2Pb + O2 → 2PbO|color|Свинец окисляется
+HNO3+PbO||PbO + 2HNO3 → Pb(NO3)2 + H2O|color|Оксид растворяется
+H2O+NaOH+PbO||PbO + 2NaOH + H2O → Na2[Pb(OH)4]|color|Оксид растворяется в щёлочи
+NaOH+Pb(OH)2||Pb(OH)2 + 2NaOH → Na2[Pb(OH)4]|color|Осадок растворяется
+HCl+PbO2||PbO2 + 4HCl → PbCl2↓ + Cl2↑ + 2H2O|gas|Выделяется хлор
+(CH3COO)2Pb+H2S||(CH3COO)2Pb + H2S → PbS↓ + 2CH3COOH|solid|Чёрный осадок
+HCl+Sn||Sn + 2HCl → SnCl2 + H2↑|gas|Олово растворяется
+Cl2+Sn||Sn + 2Cl2 → SnCl4|color|Олово сгорает в хлоре
+O2+Sn|heat|Sn + O2 → SnO2|color|Олово окисляется
+NaOH+SnCl2||SnCl2 + 2NaOH → Sn(OH)2↓ + 2NaCl|solid|Белый осадок
+NaOH+Sn(OH)2||Sn(OH)2 + 2NaOH → Na2[Sn(OH)4]|color|Осадок растворяется
+HgCl2+SnCl2||SnCl2 + 2HgCl2 → SnCl4 + Hg2Cl2↓|solid|Белый осадок каломели
+HgO|heat|2HgO → 2Hg + O2↑|gas|Оксид ртути разлагается
+Hg+O2|heat|2Hg + O2 → 2HgO|color|Красный оксид ртути
+Cl2+Hg||Hg + Cl2 → HgCl2|color|Ртуть реагирует с хлором
+HgCl2+KI||HgCl2 + 2KI → HgI2↓ + 2KCl|solid|Оранжево-красный осадок
+HgI2+KI||HgI2 + 2KI → K2[HgI4]|color|Осадок растворяется в избытке иодида
+Hg(NO3)2+NaOH||Hg(NO3)2 + 2NaOH → HgO↓ + 2NaNO3 + H2O|solid|Жёлтый осадок
+Cu+Hg(NO3)2||Hg(NO3)2 + Cu → Cu(NO3)2 + Hg|color|Выделяется ртуть
+Ag2O|heat|2Ag2O → 4Ag + O2↑|gas|Оксид серебра разлагается
+AgBr+Na2S2O3||AgBr + 2Na2S2O3 → Na3[Ag(S2O3)2] + NaBr|color|Осадок растворяется
+Cu2O+H2SO4||Cu2O + H2SO4 → CuSO4 + Cu↓ + H2O|solid|Выделяется красная медь
+CuCl2+KI||2CuCl2 + 4KI → 2CuI↓ + I2 + 4KCl|solid|Осадок и бурый иод
+CuCl+NH3||CuCl + 2NH3 → [Cu(NH3)2]Cl|color|Осадок растворяется
+CoCl2+NaOH||CoCl2 + 2NaOH → Co(OH)2↓ + 2NaCl|solid|Розовый осадок
+HCl+[Ag(NH3)2]Cl+HNO3||[Ag(NH3)2]Cl + 2HNO3 → AgCl↓ + 2NH4NO3|solid|Белый осадок при подкислении
+Fe(SCN)3+NaF||Fe(SCN)3 + 6NaF → Na3[FeF6] + 3NaSCN|color|Красный цвет исчезает
+Al2O3+HF+NaF||Al2O3 + 6HF + 6NaF → 2Na3[AlF6] + 3H2O|color|Образуется криолит
+NaCl|electro|2NaCl → 2Na + Cl2↑|gas|Электролиз расплава
+H2O+NaCl|electro|2NaCl + 2H2O → 2NaOH + H2↑ + Cl2↑|gas|Электролиз раствора, щелочная среда у катода
+CuSO4+H2O|electro|2CuSO4 + 2H2O → 2Cu↓ + O2↑ + 2H2SO4|gas|На катоде медь, на аноде кислород
+CuCl2|electro|CuCl2 → Cu↓ + Cl2↑|gas|На катоде медь, на аноде хлор
+AgNO3+H2O|electro|4AgNO3 + 2H2O → 4Ag↓ + O2↑ + 4HNO3|gas|На катоде серебро
+H2O+KI|electro|2KI + 2H2O → 2KOH + H2↑ + I2|gas|У анода бурый иод
+H2O+KBr|electro|2KBr + 2H2O → 2KOH + H2↑ + Br2|gas|У анода бурый бром
+H2O+ZnSO4|electro|2ZnSO4 + 2H2O → 2Zn↓ + O2↑ + 2H2SO4|gas|На катоде цинк
+H2O+Pb(NO3)2|electro|2Pb(NO3)2 + 2H2O → 2Pb↓ + O2↑ + 4HNO3|gas|На катоде свинец
+MgCl2|electro|MgCl2 → Mg + Cl2↑|gas|Электролиз расплава
+NaOH|electro|4NaOH → 4Na + O2↑ + 2H2O|gas|Электролиз расплава
+(NH4)2C2O4+CaCl2||CaCl2 + (NH4)2C2O4 → CaC2O4↓ + 2NH4Cl|solid|Белый осадок оксалата кальция
+H2SO4+HOOC-COOH+KMnO4||2KMnO4 + 5HOOC-COOH + 3H2SO4 → 2MnSO4 + 10CO2↑ + K2SO4 + 8H2O|gas|Раствор обесцвечивается
+K4[Fe(CN)6]+ZnSO4||3ZnSO4 + 2K4[Fe(CN)6] → K2Zn3[Fe(CN)6]2↓ + 3K2SO4|solid|Белый осадок
+C4H10|heat|C4H10 → C2H6 + C2H4|color|Крекинг бутана
+C2H6|heat|C2H6 → C2H4 + H2↑|gas|Дегидрирование этана
+C3H8|heat|C3H8 → C3H6 + H2↑|gas|Дегидрирование пропана
+C6H14|heat|C6H14 → C6H6 + 4H2↑|gas|Ароматизация гексана
+CH4+O2+V2O5|heat|CH4 + O2 → HCHO + H2O|color|Неполное окисление метана
+CH4+S|heat|CH4 + 4S → CS2 + 2H2S↑|gas|Образуется сероуглерод
+Cl2+CH3Cl|uv|CH3Cl + Cl2 → CH2Cl2 + HCl↑|gas|Хлорирование на свету
+Cl2+CH2Cl2|uv|CH2Cl2 + Cl2 → CHCl3 + HCl↑|gas|Хлорирование на свету
+Cl2+CHCl3|uv|CHCl3 + Cl2 → CCl4 + HCl↑|gas|Хлорирование на свету
+Ag+C2H4+O2|heat|2C2H4 + O2 → 2C2H4O|color|Образуется оксид этилена
+C2H4+Cl2||C2H4 + Cl2 → C2H4Cl2|color|Хлор присоединяется
+C3H6+H2O|heat|C3H6 + H2O → C3H7OH|color|Гидратация пропена
+C2H4+H2SO4+KMnO4||5C2H4 + 12KMnO4 + 18H2SO4 → 10CO2↑ + 12MnSO4 + 6K2SO4 + 28H2O|gas|Раствор обесцвечивается
+C3H6+H2SO4+KMnO4||5C3H6 + 10KMnO4 + 15H2SO4 → 5CH3COOH + 5CO2↑ + 10MnSO4 + 5K2SO4 + 20H2O|gas|Раствор обесцвечивается
+Br2+C4H6||C4H6 + Br2 → C4H6Br2|color|Бромная вода обесцвечивается
+C4H6+H2|heat|C4H6 + 2H2 → C4H10|color|Гидрирование бутадиена
+C2H2+CH3COOH|heat|C2H2 + CH3COOH → CH3COOCH=CH2|color|Образуется винилацетат
+Br2+C3H4||C3H4 + 2Br2 → C3H4Br4|color|Бромная вода обесцвечивается
+C2H2+KMnO4+H2O||3C2H2 + 8KMnO4 → 3K2C2O4 + 8MnO2↓ + 2KOH + 2H2O|solid|Раствор обесцвечивается, бурый осадок
+CaC2+HCl||CaC2 + 2HCl → CaCl2 + C2H2↑|gas|Выделяется ацетилен
+C6H6+Cl2|heat|C6H6 + Cl2 → C6H5Cl + HCl↑|gas|Замещение на катализаторе FeCl3
+Cl2+C6H6|uv|C6H6 + 3Cl2 → C6H6Cl6|color|Присоединение хлора на свету
+C6H6+C2H4|heat|C6H6 + C2H4 → C6H5C2H5|color|Алкилирование бензола
+C3H6+C6H6|heat|C6H6 + C3H6 → C6H5CH(CH3)2|color|Получение кумола
+H2SO4k+C6H6|heat|C6H6 + H2SO4k → C6H5SO3H + H2O|color|Сульфирование
+Cl2+C6H5CH3|uv|C6H5CH3 + Cl2 → C6H5CH2Cl + HCl↑|gas|Хлорирование в боковую цепь на свету
+C6H5CH3+H2|heat|C6H5CH3 + 3H2 → C7H14|color|Гидрирование толуола
+C6H5CH3+KMnO4|heat|C6H5CH3 + 2KMnO4 → C6H5COOK + 2MnO2↓ + KOH + H2O|solid|Раствор обесцвечивается, бурый осадок
+C6H12+Br2|uv|C6H12 + Br2 → C6H11Br + HBr↑|gas|Замещение на свету
+Br2+C6H10||C6H10 + Br2 → C6H10Br2|color|Бромная вода обесцвечивается
+C6H10+H2|heat|C6H10 + H2 → C6H12|color|Гидрирование
+Mg+CH3Br||CH3Br + Mg → CH3MgBr|color|Реактив Гриньяра образуется в эфире
+Mg+C2H5Br||C2H5Br + Mg → C2H5MgBr|color|Реактив Гриньяра образуется в эфире
+H2O+CH3MgBr||CH3MgBr + H2O → CH4↑ + Mg(OH)Br|gas|Реактив Гриньяра разлагается водой
+NaOH+CHCl3||CHCl3 + 4NaOH → HCOONa + 3NaCl + 2H2O|color|Хлороформ гидролизуется
+NH3+C2H5Cl||C2H5Cl + 2NH3 → C2H5NH2 + NH4Cl|color|Образуется этиламин
+NH3+CH3Cl||CH3Cl + 2NH3 → CH3NH2 + NH4Cl|color|Образуется метиламин
+KOH+C2H4Cl2|heat|C2H4Cl2 + 2KOH → C2H2 + 2KCl + 2H2O|color|Отщепление галогеноводорода, ацетилен
+Zn+C2H4Br2||C2H4Br2 + Zn → C2H4 + ZnBr2|color|Образуется этилен
+KOH+C2H4Br2|heat|C2H4Br2 + 2KOH → C2H2 + 2KBr + 2H2O|color|Отщепление галогеноводорода, ацетилен
+NaOH+C6H5Cl|heat|C6H5Cl + 2NaOH → C6H5ONa + NaCl + H2O|color|Гидролиз хлорбензола при высоких температуре и давлении
+NaOH+C6H5CH2Cl||C6H5CH2Cl + NaOH → C6H5CH2OH + NaCl|color|Гидролиз
+C2H5OH+KMnO4+H2SO4||5C2H5OH + 4KMnO4 + 6H2SO4 → 5CH3COOH + 4MnSO4 + 2K2SO4 + 11H2O|color|Раствор обесцвечивается
+C2H5OH+K2Cr2O7+H2SO4|heat|3C2H5OH + K2Cr2O7 + 4H2SO4 → 3CH3CHO + Cr2(SO4)3 + K2SO4 + 7H2O|color|Оранжевый раствор зеленеет, запах яблок
+C2H5OH+Cu+O2|heat|2C2H5OH + O2 → 2CH3CHO + 2H2O|color|Окисление на медной сетке
+Na+C3H5(OH)3||2C3H5(OH)3 + 6Na → 2C3H5(ONa)3 + 3H2↑|gas|Выделяется водород
+Na+C2H4(OH)2||2C2H4(OH)2 + 2Na → 2C2H4(OH)ONa + H2↑|gas|Выделяется водород
+Na+C3H7OH||2C3H7OH + 2Na → 2C3H7ONa + H2↑|gas|Выделяется водород
+CuO+C3H7OH|heat|C3H7OH + CuO → C2H5CHO + Cu↓ + H2O|solid|Чёрный оксид краснеет
+C3H7OH|heat|C3H7OH → C3H6 + H2O|color|Дегидратация спирта
+CH3OH+HCl|heat|CH3OH + HCl → CH3Cl + H2O|color|Образуется хлорметан
+CH3OH+CO|heat|CH3OH + CO → CH3COOH|color|Карбонилирование метанола
+CH3OH+Cu+O2|heat|2CH3OH + O2 → 2HCHO + 2H2O|color|Окисление до формальдегида
+CH3OH|heat|2CH3OH → CH3OCH3 + H2O|color|Образуется диметиловый эфир
+C3H5(OH)3+C17H35COOH|heat|C3H5(OH)3 + 3C17H35COOH → (C17H35COO)3C3H5 + 3H2O|color|Образуется жир
+NaOH+(C17H35COO)3C3H5|heat|(C17H35COO)3C3H5 + 3NaOH → 3C17H35COONa + C3H5(OH)3|color|Омыление жира, образуется мыло
+H2+(C17H33COO)3C3H5|heat|(C17H33COO)3C3H5 + 3H2 → (C17H35COO)3C3H5|color|Гидрирование масла в жир
+HCl+C17H35COONa||C17H35COONa + HCl → C17H35COOH + NaCl|color|Мыло разлагается кислотой
+Br2+C17H33COOH||C17H33COOH + Br2 → C17H33Br2COOH|color|Бромная вода обесцвечивается
+C17H33COOH+H2|heat|C17H33COOH + H2 → C17H35COOH|color|Гидрирование
+C6H5ONa+HCl||C6H5ONa + HCl → C6H5OH + NaCl|color|Раствор мутнеет, выделяется фенол
+C6H5ONa+CO2+H2O||C6H5ONa + CO2 + H2O → C6H5OH + NaHCO3|color|Раствор мутнеет
+C6H5OH+Na2CO3||C6H5OH + Na2CO3 → C6H5ONa + NaHCO3|color|Фенол растворяется в соде
+C6H5OH+H2|heat|C6H5OH + 3H2 → C6H11OH|color|Гидрирование фенола
+C2H4O+H2O||C2H4O + H2O → C2H4(OH)2|color|Образуется этиленгликоль
+C6H5CH2OH+CuO|heat|C6H5CH2OH + CuO → C6H5CHO + Cu↓ + H2O|solid|Чёрный оксид краснеет, запах миндаля
+H2+HCHO|heat|HCHO + H2 → CH3OH|color|Гидрирование формальдегида
+HCHO+NH3||6HCHO + 4NH3 → C6H12N4 + 6H2O|color|Образуется уротропин
+H2+C6H5CHO|heat|C6H5CHO + H2 → C6H5CH2OH|color|Гидрирование
+Ag2O+C6H5CHO||C6H5CHO + Ag2O → C6H5COOH + 2Ag↓|solid|Серебряное зеркало
+Ag2O+C2H5CHO||C2H5CHO + Ag2O → C2H5COOH + 2Ag↓|solid|Серебряное зеркало
+I2+NaOH+CH3COCH3||CH3COCH3 + 3I2 + 4NaOH → CHI3↓ + CH3COONa + 3NaI + 3H2O|solid|Жёлтый осадок йодоформа
+NaOH+CCl3CHO||CCl3CHO + NaOH → CHCl3 + HCOONa|color|Расщепление хлораля
+HCOOH+KMnO4+H2SO4||5HCOOH + 2KMnO4 + 3H2SO4 → 5CO2↑ + 2MnSO4 + K2SO4 + 8H2O|gas|Раствор обесцвечивается
+NaOH+HOOC-COOH||HOOC-COOH + 2NaOH → NaOOC-COONa + 2H2O|color|Нейтрализация
+C6H5COOH+NaOH||C6H5COOH + NaOH → C6H5COONa + H2O|color|Нейтрализация
+C6H5COOH+NaHCO3||C6H5COOH + NaHCO3 → C6H5COONa + CO2↑ + H2O|gas|Шипение
+NaOH+C6H5COONa|heat|C6H5COONa + NaOH → C6H6 + Na2CO3|color|Декарбоксилирование
+CH3COOH+Cl2|heat|CH3COOH + Cl2 → ClCH2COOH + HCl↑|gas|Хлорирование уксусной кислоты
+CH3COOH+PCl5||CH3COOH + PCl5 → CH3COCl + POCl3 + HCl↑|gas|Образуется хлорангидрид
+CH3COOH+NH3||CH3COOH + NH3 → CH3COONH4|color|Образуется ацетат аммония
+CH3COONH4|heat|CH3COONH4 → CH3CONH2 + H2O|color|Образуется ацетамид
+NaOH+CH3CONH2|heat|CH3CONH2 + NaOH → CH3COONa + NH3↑|gas|Запах аммиака
+(CH3CO)2O+H2O||(CH3CO)2O + H2O → 2CH3COOH|color|Ангидрид гидролизуется
+C2H5OH+(CH3CO)2O|heat|(CH3CO)2O + C2H5OH → CH3COOC2H5 + CH3COOH|color|Запах эфира
+CH3COCl+H2O||CH3COCl + H2O → CH3COOH + HCl↑|gas|Бурное гидролизование
+CH3COCl+C2H5OH||CH3COCl + C2H5OH → CH3COOC2H5 + HCl↑|gas|Запах эфира
+CH3COCl+NH3||CH3COCl + 2NH3 → CH3CONH2 + NH4Cl|color|Белый дым
+CH3COONa+HCl||CH3COONa + HCl → CH3COOH + NaCl|color|Запах уксуса
+CH3COONa+H2SO4||2CH3COONa + H2SO4 → 2CH3COOH + Na2SO4|color|Запах уксуса
+CH3COOC2H5+H2O|heat|CH3COOC2H5 + H2O → CH3COOH + C2H5OH|color|Гидролиз эфира
+CH3COOCH3+NaOH|heat|CH3COOCH3 + NaOH → CH3COONa + CH3OH|color|Омыление эфира
+CH3COOCH3+H2O|heat|CH3COOCH3 + H2O → CH3COOH + CH3OH|color|Гидролиз эфира
+HCOOC2H5+NaOH|heat|HCOOC2H5 + NaOH → HCOONa + C2H5OH|color|Омыление эфира
+CH3CH(OH)COOH+NaOH||CH3CH(OH)COOH + NaOH → CH3CH(OH)COONa + H2O|color|Нейтрализация
+CH3NH2+O2|heat|4CH3NH2 + 9O2 → 4CO2↑ + 10H2O↑ + 2N2↑|gas|Амин горит
+C2H5NH2+O2|heat|4C2H5NH2 + 15O2 → 8CO2↑ + 14H2O↑ + 2N2↑|gas|Амин горит
+C6H5NH2+O2|heat|4C6H5NH2 + 31O2 → 24CO2↑ + 14H2O↑ + 2N2↑|gas|Анилин горит коптящим пламенем
+HCl+C2H5NH2||C2H5NH2 + HCl → C2H5NH3Cl|color|Образуется соль
+HCl+(CH3)2NH||(CH3)2NH + HCl → (CH3)2NH2Cl|color|Образуется соль
+HCl+(CH3)3N||(CH3)3N + HCl → (CH3)3NHCl|color|Образуется соль
+CH3Cl+CH3NH2||CH3NH2 + CH3Cl → (CH3)2NH + HCl|color|Алкилирование амина
+C6H5NH2+HCl+NaNO2||C6H5NH2 + NaNO2 + 2HCl → C6H5N2Cl + NaCl + 2H2O|color|Диазотирование на холоде
+C6H5N2Cl+H2O|heat|C6H5N2Cl + H2O → C6H5OH + N2↑ + HCl|gas|Разложение соли диазония
+H2+CH3NO2||CH3NO2 + 3H2 → CH3NH2 + 2H2O|color|Восстановление нитросоединения
+H2O+CH3CN|heat|CH3CN + 2H2O → CH3COONH4|color|Гидролиз нитрила
+CH3CN+H2|heat|CH3CN + 2H2 → C2H5NH2|color|Гидрирование нитрила
+CO(NH2)2+H2O|heat|CO(NH2)2 + H2O → CO2↑ + 2NH3↑|gas|Гидролиз мочевины
+CO(NH2)2+HNO2||CO(NH2)2 + 2HNO2 → CO2↑ + 2N2↑ + 3H2O|gas|Выделяется азот
+C5H5N+HCl||C5H5N + HCl → C5H5NHCl|color|Образуется соль пиридиния
+HCl+NH2CH2COOH||NH2CH2COOH + HCl → ClH3NCH2COOH|color|Аминокислота проявляет основные свойства
+NaOH+NH2CH2COOH||NH2CH2COOH + NaOH → NH2CH2COONa + H2O|color|Аминокислота проявляет кислотные свойства
+C2H5OH+NH2CH2COOH|heat|NH2CH2COOH + C2H5OH → NH2CH2COOC2H5 + H2O|color|Образуется эфир аминокислоты
+NH2CH2COOH|heat|2NH2CH2COOH → NH2CH2CONHCH2COOH + H2O|color|Образуется дипептид
+HNO2+NH2CH2COOH||NH2CH2COOH + HNO2 → HOCH2COOH + N2↑ + H2O|gas|Выделяется азот
+C12H22O11+H2O|heat|C12H22O11 + H2O → 2C6H12O6|color|Сахароза гидролизуется
+C6H12O6+H2|heat|C6H12O6 + H2 → C6H14O6|color|Образуется сорбит
+C6H12O6|heat|C6H12O6 → 2C2H5OH + 2CO2↑|gas|Спиртовое брожение
+C6H12O6||C6H12O6 → 2CH3CH(OH)COOH|color|Молочнокислое брожение
+Br2+C6H12O6+H2O||C6H12O6 + Br2 + H2O → C6H12O7 + 2HBr|color|Бромная вода обесцвечивается
+CO2+H2O|uv|6CO2 + 6H2O → C6H12O6 + 6O2↑|gas|Фотосинтез
+(NH4)2SO4+Ba(OH)2||(NH4)2SO4 + Ba(OH)2 → BaSO4↓ + 2NH3↑ + 2H2O|gas|Осадок и запах аммиака
+(NH4)2CO3+Ba(OH)2||(NH4)2CO3 + Ba(OH)2 → BaCO3↓ + 2NH3↑ + 2H2O|gas|Осадок и запах аммиака
+H3PO4+NaOH||H3PO4 + NaOH → NaH2PO4 + H2O|color|Первая ступень нейтрализации
+FeCl3+Zn||2FeCl3 + Zn → 2FeCl2 + ZnCl2|color|Раствор светлеет

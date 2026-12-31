@@ -39,7 +39,10 @@ function subsets(list) {
     out.push([a]);
     list.slice(i + 1).forEach((b, j) => {
       out.push([a, b]);
-      list.slice(i + j + 2).forEach(c => out.push([a, b, c]));
+      list.slice(i + j + 2).forEach((c, k) => {
+        out.push([a, b, c]);
+        list.slice(i + j + k + 3).forEach(d => out.push([a, b, c, d]));
+      });
     });
   });
   return out;
@@ -66,7 +69,7 @@ function simulate(initial, lookup, options = {}) {
       const id = list.slice().sort().join('+') + '>' + r.eq;
       if (!p || used.has(id) || !p.left.every(x => avail.includes(x.f))) continue;
       // неявная вода участвует только в реакциях с активными металлами, оксидами и карбонатами
-      if (list.includes('H2O') && !have.includes('H2O') && !list.some(f => WETS.test(f))) continue;
+      if (list.includes('H2O') && !have.includes('H2O') && !list.some(f => WETS.test(f)) && !options.wet?.(list)) continue;
       if (options.allow && !options.allow(list, r)) continue;
       found.push({ id, list, r, ...p, rank: rank(p.left, p.right, acids) });
     }

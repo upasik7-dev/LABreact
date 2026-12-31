@@ -1,0 +1,430 @@
+LiNO3|heat|4LiNO3 → 2Li2O + 4NO2↑ + O2↑|gas|Бурый газ, остаётся оксид лития
+Mg(NO3)2|heat|2Mg(NO3)2 → 2MgO + 4NO2↑ + O2↑|gas|Бурый газ, остаётся оксид магния
+Ca(NO3)2|heat|Ca(NO3)2 → Ca(NO2)2 + O2↑|gas|Выделяется кислород, образуется нитрит
+Ba(NO3)2|heat|Ba(NO3)2 → Ba(NO2)2 + O2↑|gas|Выделяется кислород, образуется нитрит
+Sr(NO3)2|heat|Sr(NO3)2 → Sr(NO2)2 + O2↑|gas|Выделяется кислород, образуется нитрит
+Fe(NO3)3|heat|4Fe(NO3)3 → 2Fe2O3 + 12NO2↑ + 3O2↑|gas|Бурый газ, остаётся бурый оксид
+Fe(NO3)2|heat|4Fe(NO3)2 → 2Fe2O3 + 8NO2↑ + O2↑|gas|Бурый газ, остаётся бурый оксид
+Ni(NO3)2|heat|2Ni(NO3)2 → 2NiO + 4NO2↑ + O2↑|gas|Бурый газ, остаётся серо-зелёный оксид
+Mn(NO3)2|heat|Mn(NO3)2 → MnO2 + 2NO2↑|gas|Бурый газ, остаётся бурый оксид
+Cr(NO3)3|heat|4Cr(NO3)3 → 2Cr2O3 + 12NO2↑ + 3O2↑|gas|Бурый газ, остаётся зелёный оксид
+Hg(NO3)2|heat|Hg(NO3)2 → Hg + 2NO2↑ + O2↑|gas|Бурый газ, выделяется ртуть
+Co(NO3)2|heat|2Co(NO3)2 → 2CoO + 4NO2↑ + O2↑|gas|Бурый газ, остаётся оксид кобальта
+FeCO3|heat|FeCO3 → FeO + CO2↑|gas|Выделяется углекислый газ
+PbCO3|heat|PbCO3 → PbO + CO2↑|gas|Выделяется углекислый газ
+NiCO3|heat|NiCO3 → NiO + CO2↑|gas|Выделяется углекислый газ
+MnCO3|heat|MnCO3 → MnO + CO2↑|gas|Выделяется углекислый газ
+CoCO3|heat|CoCO3 → CoO + CO2↑|gas|Выделяется углекислый газ
+SrCO3|heat|SrCO3 → SrO + CO2↑|gas|Выделяется углекислый газ
+Li2CO3|heat|Li2CO3 → Li2O + CO2↑|gas|Выделяется углекислый газ
+Ag2CO3|heat|Ag2CO3 → Ag2O + CO2↑|gas|Выделяется углекислый газ
+KHCO3|heat|2KHCO3 → K2CO3 + CO2↑ + H2O↑|gas|Выделяются газ и пар
+Mg(HCO3)2|heat|Mg(HCO3)2 → MgCO3↓ + CO2↑ + H2O|gas|Раствор мутнеет, выделяется газ
+Ba(HCO3)2|heat|Ba(HCO3)2 → BaCO3↓ + CO2↑ + H2O|gas|Раствор мутнеет, выделяется газ
+Ni(OH)2|heat|Ni(OH)2 → NiO + H2O↑|gas|Зелёный осадок темнеет
+Cr(OH)3|heat|2Cr(OH)3 → Cr2O3 + 3H2O↑|gas|Серо-зелёный осадок превращается в зелёный оксид
+Ca(OH)2|heat|Ca(OH)2 → CaO + H2O↑|gas|Известь обезвоживается
+Pb(OH)2|heat|Pb(OH)2 → PbO + H2O↑|gas|Белый осадок желтеет
+Fe(OH)2|heat|Fe(OH)2 → FeO + H2O↑|gas|Осадок чернеет
+Co(OH)2|heat|Co(OH)2 → CoO + H2O↑|gas|Розовый осадок темнеет
+Mn(OH)2|heat|Mn(OH)2 → MnO + H2O↑|gas|Осадок темнеет
+Sn(OH)2|heat|Sn(OH)2 → SnO + H2O↑|gas|Белый осадок темнеет
+Be(OH)2|heat|Be(OH)2 → BeO + H2O↑|gas|Гидроксид обезвоживается
+LiOH|heat|2LiOH → Li2O + H2O↑|gas|Гидроксид обезвоживается
+H2WO4|heat|H2WO4 → WO3 + H2O↑|gas|Жёлтый порошок обезвоживается
+H2MoO4|heat|H2MoO4 → MoO3 + H2O↑|gas|Кислота обезвоживается
+H2SnO3|heat|H2SnO3 → SnO2 + H2O↑|gas|Кислота обезвоживается
+CuSO4|heat|CuSO4 → CuO + SO3↑|gas|При сильном нагревании выделяется оксид серы
+Fe2(SO4)3|heat|Fe2(SO4)3 → Fe2O3 + 3SO3↑|gas|Остаётся бурый оксид
+Al2(SO4)3|heat|Al2(SO4)3 → Al2O3 + 3SO3↑|gas|Остаётся белый оксид
+FeSO4|heat|2FeSO4 → Fe2O3 + SO2↑ + SO3↑|gas|Остаётся бурый оксид
+(NH4)2SO4|heat|(NH4)2SO4 → NH4HSO4 + NH3↑|gas|Запах аммиака
+NH4Br|heat|NH4Br → NH3↑ + HBr↑|gas|Соль возгоняется
+NH4I|heat|NH4I → NH3↑ + HI↑|gas|Соль возгоняется
+Au2O3|heat|2Au2O3 → 4Au + 3O2↑|gas|Выделяются золото и кислород
+PbO2|heat|2PbO2 → 2PbO + O2↑|gas|Выделяется кислород
+Pb3O4|heat|2Pb3O4 → 6PbO + O2↑|gas|Выделяется кислород
+HNO3+Pb3O4||Pb3O4 + 4HNO3 → 2Pb(NO3)2 + PbO2↓ + 2H2O|solid|Красный сурик буреет
+MnO2|heat|3MnO2 → Mn3O4 + O2↑|gas|Выделяется кислород
+CuO|heat|4CuO → 2Cu2O + O2↑|gas|При сильном нагревании чёрный оксид краснеет
+N2O|heat|2N2O → 2N2↑ + O2↑|gas|Закись азота разлагается
+N2O4|heat|N2O4 → 2NO2↑|gas|Газ буреет
+NO2|cool|2NO2 → N2O4|color|Бурый газ светлеет
+O3|heat|2O3 → 3O2↑|gas|Озон разлагается
+KClO4|heat|KClO4 → KCl + 2O2↑|gas|Выделяется кислород
+NaClO3|heat|2NaClO3 → 2NaCl + 3O2↑|gas|Выделяется кислород
+NaClO|heat|3NaClO → 2NaCl + NaClO3|color|Гипохлорит диспропорционирует
+KIO3|heat|2KIO3 → 2KI + 3O2↑|gas|Выделяется кислород
+K2S2O8|heat|2K2S2O8 → 2K2SO4 + 2SO3↑ + O2↑|gas|Соль разлагается
+Na2B4O7|heat|Na2B4O7 → 2NaBO2 + B2O3|color|Бура плавится и разлагается
+HCl+Sr||Sr + 2HCl → SrCl2 + H2↑|gas|Металл растворяется
+HCl+Rb||2Rb + 2HCl → 2RbCl + H2↑|boom|Бурная реакция
+Cs+HCl||2Cs + 2HCl → 2CsCl + H2↑|boom|Взрывная реакция
+Co+HCl||Co + 2HCl → CoCl2 + H2↑|gas|Кобальт медленно растворяется
+H2SO4+Sn||Sn + H2SO4 → SnSO4 + H2↑|gas|Олово медленно растворяется
+O2+Sr|heat|2Sr + O2 → 2SrO|color|Стронций сгорает карминово-красным пламенем
+HNO3+Ni||3Ni + 8HNO3 → 3Ni(NO3)2 + 2NO↑ + 4H2O|gas|Никель растворяется
+Co+HNO3||3Co + 8HNO3 → 3Co(NO3)2 + 2NO↑ + 4H2O|gas|Кобальт растворяется
+HNO3+Sn||4Sn + 10HNO3 → 4Sn(NO3)2 + NH4NO3 + 3H2O|color|Олово растворяется
+HNO3+Mn||3Mn + 8HNO3 → 3Mn(NO3)2 + 2NO↑ + 4H2O|gas|Марганец растворяется
+HNO3+Hg||3Hg + 8HNO3 → 3Hg(NO3)2 + 2NO↑ + 4H2O|gas|Ртуть растворяется
+H2SO4k+Hg|heat|Hg + 2H2SO4k → HgSO4 + SO2↑ + 2H2O|gas|Ртуть растворяется
+H2SO4k+Sn|heat|Sn + 4H2SO4k → Sn(SO4)2 + 2SO2↑ + 4H2O|gas|Олово растворяется
+H2SO4k+Mg||4Mg + 5H2SO4k → 4MgSO4 + H2S↑ + 4H2O|gas|Запах сероводорода
+HNO3k+Mg||Mg + 4HNO3k → Mg(NO3)2 + 2NO2↑ + 2H2O|gas|Бурый газ
+HNO3k+Pb||Pb + 4HNO3k → Pb(NO3)2 + 2NO2↑ + 2H2O|gas|Бурый газ
+Cu+H2O2+H2SO4||Cu + H2O2 + H2SO4 → CuSO4 + 2H2O|color|Медь растворяется, раствор голубеет
+Cu+HCl+O2||2Cu + O2 + 4HCl → 2CuCl2 + 2H2O|color|Медь растворяется в присутствии кислорода
+C+H2|heat|C + 2H2 → CH4|color|Образуется метан
+C+S|heat|C + 2S → CS2|color|Образуется сероуглерод
+CS2+O2|heat|CS2 + 3O2 → CO2↑ + 2SO2↑|gas|Сероуглерод горит голубым пламенем
+CO+H2+Ni|heat|CO + 3H2 → CH4 + H2O↑|gas|Метанирование
+CO+Cu+H2|heat|CO + 2H2 → CH3OH|color|Синтез метанола
+K2CO3+SiO2|heat|SiO2 + K2CO3 → K2SiO3 + CO2↑|gas|Сплавление, выделяется газ
+CO2+LiOH||2LiOH + CO2 → Li2CO3 + H2O|color|Щёлочь поглощает углекислый газ
+Mg+B2O3|heat|3Mg + B2O3 → 3MgO + 2B|color|Магниетермия
+O2+SiC|heat|SiC + 2O2 → SiO2 + CO2↑|gas|Карборунд сгорает
+H2+SiCl4|heat|SiCl4 + 2H2 → Si + 4HCl↑|gas|Получение кремния
+H2O+SiCl4||SiCl4 + 3H2O → H2SiO3↓ + 4HCl|solid|Дымит на воздухе, выпадает осадок
+H2O+PCl3||PCl3 + 3H2O → H3PO3 + 3HCl|color|Бурный гидролиз
+H2O+PCl5||PCl5 + 4H2O → H3PO4 + 5HCl|color|Бурный гидролиз
+H2O+SOCl2||SOCl2 + H2O → SO2↑ + 2HCl↑|gas|Бурный гидролиз
+BCl3+H2O||BCl3 + 3H2O → H3BO3 + 3HCl|color|Бурный гидролиз
+Al2S3+H2O||Al2S3 + 6H2O → 2Al(OH)3↓ + 3H2S↑|gas|Сульфид необратимо гидролизуется
+Cr2S3+H2O||Cr2S3 + 6H2O → 2Cr(OH)3↓ + 3H2S↑|gas|Сульфид необратимо гидролизуется
+H2O+Na3P||Na3P + 3H2O → 3NaOH + PH3↑|gas|Фосфид гидролизуется
+AlN+H2O||AlN + 3H2O → Al(OH)3↓ + NH3↑|gas|Нитрид гидролизуется
+H2O+NaNH2||NaNH2 + H2O → NaOH + NH3↑|gas|Амид гидролизуется
+HCl+NiO||NiO + 2HCl → NiCl2 + H2O|color|Оксид растворяется, раствор зеленеет
+CoO+HCl||CoO + 2HCl → CoCl2 + H2O|color|Оксид растворяется, раствор розовеет
+HCl+MnO||MnO + 2HCl → MnCl2 + H2O|color|Оксид растворяется
+HCl+Mn3O4||Mn3O4 + 8HCl → 3MnCl2 + Cl2↑ + 4H2O|gas|Выделяется хлор
+Co3O4+HCl||Co3O4 + 8HCl → 3CoCl2 + Cl2↑ + 4H2O|gas|Выделяется хлор
+HCl+SnO||SnO + 2HCl → SnCl2 + H2O|color|Оксид растворяется
+H2O+NaOH+SnO||SnO + 2NaOH + H2O → Na2[Sn(OH)4]|color|Амфотерный оксид растворяется
+NaOH+SnO2|heat|SnO2 + 2NaOH → Na2SnO3 + H2O|color|Сплавление
+H2O+NaOH+SnO2||SnO2 + 2NaOH + 2H2O → Na2[Sn(OH)6]|color|Оксид растворяется в горячей щёлочи
+HCl+Sb2O3||Sb2O3 + 6HCl → 2SbCl3 + 3H2O|color|Оксид растворяется
+H2O+NaOH+Sb2O3||Sb2O3 + 2NaOH + 3H2O → 2Na[Sb(OH)4]|color|Амфотерный оксид растворяется
+As2O3+NaOH||As2O3 + 6NaOH → 2Na3AsO3 + 3H2O|color|Кислотный оксид растворяется в щёлочи
+As2O5+H2O||As2O5 + 3H2O → 2H3AsO4|color|Образуется мышьяковая кислота
+Bi2O3+HCl||Bi2O3 + 6HCl → 2BiCl3 + 3H2O|color|Оксид растворяется
+BiCl3+H2O||BiCl3 + H2O → BiOCl↓ + 2HCl|solid|Выпадает белый осадок
+H2O+SbCl3||SbCl3 + H2O → SbOCl↓ + 2HCl|solid|Выпадает белый осадок
+MoO3+NaOH||MoO3 + 2NaOH → Na2MoO4 + H2O|color|Оксид растворяется
+NaOH+WO3||WO3 + 2NaOH → Na2WO4 + H2O|color|Оксид растворяется
+CdO+HCl||CdO + 2HCl → CdCl2 + H2O|color|Оксид растворяется
+Cd(OH)2+NH3||Cd(OH)2 + 4NH3 → [Cd(NH3)4](OH)2|color|Осадок растворяется в аммиаке
+H2O+SeO2||SeO2 + H2O → H2SeO3|color|Образуется селенистая кислота
+H2O+SeO2+SO2||SeO2 + 2SO2 + 2H2O → Se↓ + 2H2SO4|solid|Выпадает красный селен
+H2O+H2SeO3+SO2||H2SeO3 + 2SO2 + H2O → Se↓ + 2H2SO4|solid|Выпадает красный селен
+H2Se+O2||2H2Se + O2 → 2Se↓ + 2H2O|solid|Выпадает красный селен
+NaOH+TeO2||TeO2 + 2NaOH → Na2TeO3 + H2O|color|Оксид растворяется в щёлочи
+H2O+OF2||OF2 + H2O → O2↑ + 2HF|gas|Выделяется кислород
+Cl2O+H2O||Cl2O + H2O → 2HClO|color|Образуется хлорноватистая кислота
+Cl2O7+H2O||Cl2O7 + H2O → 2HClO4|color|Образуется хлорная кислота
+ClO2+NaOH||2ClO2 + 2NaOH → NaClO2 + NaClO3 + H2O|color|Жёлтый газ поглощается
+H2O+P2O3||P2O3 + 3H2O → 2H3PO3|color|Образуется фосфористая кислота
+O2+P2O3||P2O3 + O2 → P2O5|color|Оксид окисляется
+H2O+N2O3||N2O3 + H2O → 2HNO2|color|Образуется азистая кислота
+H2+N2O|heat|N2O + H2 → N2↑ + H2O↑|gas|Закись азота восстанавливается
+H2+NO|heat|2NO + 2H2 → N2↑ + 2H2O↑|gas|Оксид азота восстанавливается
+H2SO4+SO3||H2SO4 + SO3 → H2S2O7|color|Образуется олеум
+H2O+H2S2O7||H2S2O7 + H2O → 2H2SO4|color|Олеум разбавляется
+KI+(NH4)2S2O8||(NH4)2S2O8 + 2KI → (NH4)2SO4 + K2SO4 + I2|color|Выделяется бурый иод
+HI+HIO3||HIO3 + 5HI → 3I2 + 3H2O|color|Выделяется бурый иод
+HIO3+NaOH||HIO3 + NaOH → NaIO3 + H2O|color|Нейтрализация
+I2+KOH|heat|3I2 + 6KOH → 5KI + KIO3 + 3H2O|color|В горячей щёлочи образуется иодат
+H2SO4+KBr+KBrO3||KBrO3 + 5KBr + 3H2SO4 → 3Br2 + 3K2SO4 + 3H2O|color|Выделяется бурый бром
+H2O2+NaClO||NaClO + H2O2 → NaCl + H2O + O2↑|gas|Выделяется кислород
+H2SO4+KI+NaClO||NaClO + 2KI + H2SO4 → NaCl + I2 + K2SO4 + H2O|color|Выделяется бурый иод
+Na2SO3+NaClO||NaClO + Na2SO3 → NaCl + Na2SO4|color|Гипохлорит восстанавливается
+NH3+NaClO||NaClO + 2NH3 → N2H4 + NaCl + H2O|color|Образуется гидразин
+Ca(ClO)2+CO2+H2O||Ca(ClO)2 + CO2 + H2O → CaCO3↓ + 2HClO|solid|Выпадает осадок, образуется хлорноватистая кислота
+CaOCl2+HCl||CaOCl2 + 2HCl → CaCl2 + Cl2↑ + H2O|gas|Выделяется хлор
+HF+KF||HF + KF → KHF2|color|Образуется гидродифторид калия
+HI+HNO3||6HI + 2HNO3 → 3I2 + 2NO↑ + 4H2O|gas|Выделяется иод и бесцветный газ
+FeCl3+HI||2HI + 2FeCl3 → I2 + 2FeCl2 + 2HCl|color|Раствор буреет
+H2O2+HBr||2HBr + H2O2 → Br2 + 2H2O|color|Раствор буреет
+H2O2+HI||2HI + H2O2 → I2 + 2H2O|color|Раствор буреет
+HBr+NH3||NH3 + HBr → NH4Br|color|Образуется соль аммония
+HI+NH3||NH3 + HI → NH4I|color|Образуется соль аммония
+HF+NH3||NH3 + HF → NH4F|color|Образуется соль аммония
+B2H6+O2||B2H6 + 3O2 → B2O3 + 3H2O|color|Диборан самовоспламеняется
+B2H6+H2O||B2H6 + 6H2O → 2H3BO3 + 6H2↑|gas|Гидролиз диборана
+B+HNO3k|heat|B + 3HNO3k → H3BO3 + 3NO2↑|gas|Бурый газ
+H3BO3+NaOH||H3BO3 + NaOH → NaBO2 + 2H2O|color|Нейтрализация
+HF+Si+HNO3k||3Si + 4HNO3k + 18HF → 3H2SiF6 + 4NO↑ + 8H2O|gas|Кремний растворяется в смеси кислот
+HF+SiF4||SiF4 + 2HF → H2SiF6|color|Образуется кремнефтористоводородная кислота
+HBr+KMnO4||2KMnO4 + 16HBr → 2KBr + 2MnBr2 + 5Br2 + 8H2O|color|Выделяется бурый бром
+HCl+KMnO4+SnCl2||2KMnO4 + 5SnCl2 + 16HCl → 2KCl + 2MnCl2 + 5SnCl4 + 8H2O|color|Раствор обесцвечивается
+H2O+KMnO4+MnSO4||2KMnO4 + 3MnSO4 + 2H2O → 5MnO2↓ + K2SO4 + 2H2SO4|solid|Выпадает бурый осадок
+H2O2+KMnO4||2KMnO4 + 3H2O2 → 2MnO2↓ + 3O2↑ + 2KOH + 2H2O|gas|Бурый осадок и кислород
+CH3CHO+H2SO4+KMnO4||5CH3CHO + 2KMnO4 + 3H2SO4 → 5CH3COOH + 2MnSO4 + K2SO4 + 3H2O|color|Раствор обесцвечивается
+FeCl2+HCl+KMnO4||5FeCl2 + KMnO4 + 8HCl → 5FeCl3 + MnCl2 + KCl + 4H2O|color|Раствор обесцвечивается, затем желтеет
+H2SO4+K2Cr2O7+Na2SO3||K2Cr2O7 + 3Na2SO3 + 4H2SO4 → Cr2(SO4)3 + 3Na2SO4 + K2SO4 + 4H2O|color|Оранжевый раствор зеленеет
+H2SO4+K2Cr2O7+SO2||K2Cr2O7 + 3SO2 + H2SO4 → Cr2(SO4)3 + K2SO4 + H2O|color|Оранжевый раствор зеленеет
+H2SO4+K2Cr2O7+NaNO2||K2Cr2O7 + 3NaNO2 + 4H2SO4 → Cr2(SO4)3 + 3NaNO3 + K2SO4 + 4H2O|color|Оранжевый раствор зеленеет
+HCl+K2Cr2O7+SnCl2||K2Cr2O7 + 3SnCl2 + 14HCl → 2CrCl3 + 3SnCl4 + 2KCl + 7H2O|color|Оранжевый раствор зеленеет
+HBr+K2Cr2O7||K2Cr2O7 + 14HBr → 2CrBr3 + 3Br2 + 2KBr + 7H2O|color|Выделяется бурый бром
+H2SO4+K2Cr2O7+Zn||K2Cr2O7 + 3Zn + 7H2SO4 → Cr2(SO4)3 + 3ZnSO4 + K2SO4 + 7H2O|color|Оранжевый раствор зеленеет
+FeCl2+HCl+K2Cr2O7||K2Cr2O7 + 6FeCl2 + 14HCl → 2CrCl3 + 6FeCl3 + 2KCl + 7H2O|color|Оранжевый раствор зеленеет
+H2O2+NaNO2||NaNO2 + H2O2 → NaNO3 + H2O|color|Нитрит окисляется
+Cl2+H2O+NaNO2||NaNO2 + Cl2 + H2O → NaNO3 + 2HCl|color|Хлор поглощается
+FeSO4+H2SO4+NaNO2||2NaNO2 + 2FeSO4 + 2H2SO4 → Fe2(SO4)3 + 2NO↑ + Na2SO4 + 2H2O|gas|Раствор желтеет, выделяется NO
+H2O2+Na2SO3||H2O2 + Na2SO3 → Na2SO4 + H2O|color|Сульфит окисляется
+H2O2+SO2||H2O2 + SO2 → H2SO4|color|Сернистый газ окисляется
+H2O2+H2S||H2O2 + H2S → S↓ + 2H2O|solid|Выпадает сера
+H2O2+HCl||H2O2 + 2HCl → Cl2↑ + 2H2O|gas|Выделяется хлор
+Cr(OH)3+H2O2+NaOH||2Cr(OH)3 + 3H2O2 + 4NaOH → 2Na2CrO4 + 8H2O|color|Раствор становится жёлтым
+Br2+H2O+Na2SO3||Na2SO3 + Br2 + H2O → Na2SO4 + 2HBr|color|Бромная вода обесцвечивается
+FeCl3+H2O+Na2SO3||Na2SO3 + 2FeCl3 + H2O → Na2SO4 + 2FeCl2 + 2HCl|color|Раствор светлеет
+Cl2+SnCl2||SnCl2 + Cl2 → SnCl4|color|Хлор поглощается
+H2SO4+KI+KIO3||5KI + KIO3 + 3H2SO4 → 3I2 + 3K2SO4 + 3H2O|color|Выделяется бурый иод
+I2+KI||KI + I2 → K[I3]|color|Иод растворяется в растворе иодида
+H2SO4k+KBr|heat|2KBr + 2H2SO4k → K2SO4 + Br2 + SO2↑ + 2H2O|gas|Бурый бром и запах SO2
+H2SO4+MnO2+NaCl||2NaCl + MnO2 + 3H2SO4 → 2NaHSO4 + MnSO4 + Cl2↑ + 2H2O|gas|Выделяется хлор
+H2SO4+MnO2+NaBr||2NaBr + MnO2 + 3H2SO4 → 2NaHSO4 + MnSO4 + Br2 + 2H2O|color|Выделяется бурый бром
+Br2+FeSO4||6FeSO4 + 3Br2 → 2Fe2(SO4)3 + 2FeBr3|color|Раствор желтеет
+FeCl2+H2O2+HCl||2FeCl2 + H2O2 + 2HCl → 2FeCl3 + 2H2O|color|Раствор желтеет
+Cl2+Fe(OH)3+KOH||2Fe(OH)3 + 3Cl2 + 10KOH → 2K2FeO4 + 6KCl + 8H2O|color|Раствор становится фиолетовым
+Cu2O+HNO3||3Cu2O + 14HNO3 → 6Cu(NO3)2 + 2NO↑ + 7H2O|gas|Оксид растворяется
+CuS+HNO3||3CuS + 8HNO3 → 3CuSO4 + 8NO↑ + 4H2O|gas|Чёрный осадок растворяется
+CuS+O2|heat|2CuS + 3O2 → 2CuO + 2SO2↑|gas|Обжиг сульфида
+Cu2S+O2|heat|Cu2S + 2O2 → 2CuO + SO2↑|gas|Обжиг сульфида
+H2S+Hg(NO3)2||Hg(NO3)2 + H2S → HgS↓ + 2HNO3|solid|Чёрный осадок
+HgS+O2|heat|HgS + O2 → Hg + SO2↑|gas|Обжиг киновари
+NaOH+V2O5||V2O5 + 6NaOH → 2Na3VO4 + 3H2O|color|Оксид растворяется
+Mg+TiCl4|heat|TiCl4 + 2Mg → Ti + 2MgCl2|color|Получение титана
+H2+NiO|heat|NiO + H2 → Ni + H2O↑|gas|Оксид восстанавливается
+H2SO4+[Cu(NH3)4]SO4||[Cu(NH3)4]SO4 + 2H2SO4 → CuSO4 + 2(NH4)2SO4|color|Синяя окраска ослабевает
+HCl+[Zn(NH3)4]Cl2||[Zn(NH3)4]Cl2 + 4HCl → ZnCl2 + 4NH4Cl|color|Комплекс разрушается
+AgI+KI||AgI + KI → K[AgI2]|color|Осадок растворяется в избытке иодида
+CuCl+HCl||CuCl + HCl → H[CuCl2]|color|Осадок растворяется
+KI+PbI2||PbI2 + 2KI → K2[PbI4]|color|Жёлтый осадок растворяется
+Cu(OH)2+NaOH||Cu(OH)2 + 2NaOH → Na2[Cu(OH)4]|color|Осадок растворяется в концентрированной щёлочи, раствор синий
+Co(OH)2+NH3||Co(OH)2 + 6NH3 → [Co(NH3)6](OH)2|color|Осадок растворяется
+NH3+NiCl2||NiCl2 + 6NH3 → [Ni(NH3)6]Cl2|color|Раствор становится синим
+CoCl2+NH3||CoCl2 + 6NH3 → [Co(NH3)6]Cl2|color|Раствор становится розово-коричневым
+Fe2(SO4)3+K4[Fe(CN)6]||2Fe2(SO4)3 + 3K4[Fe(CN)6] → Fe4[Fe(CN)6]3↓ + 6K2SO4|solid|Берлинская лазурь
+AlCl3+NaF||AlCl3 + 6NaF → Na3[AlF6] + 3NaCl|color|Образуется комплекс
+HgCl2+NH3||HgCl2 + 2NH3 → Hg(NH2)Cl↓ + NH4Cl|solid|Выпадает белый осадок
+Hg(NO3)2+KI||Hg(NO3)2 + 2KI → HgI2↓ + 2KNO3|solid|Оранжево-красный осадок
+AgNO3+HgCl2||HgCl2 + 2AgNO3 → 2AgCl↓ + Hg(NO3)2|solid|Белый творожистый осадок
+AgNO3+SnCl2||SnCl2 + 2AgNO3 → 2AgCl↓ + Sn(NO3)2|solid|Белый творожистый осадок
+FeCl3+NaHCO3||FeCl3 + 3NaHCO3 → Fe(OH)3↓ + 3CO2↑ + 3NaCl|gas|Бурый осадок и шипение
+AlCl3+NaHCO3||AlCl3 + 3NaHCO3 → Al(OH)3↓ + 3CO2↑ + 3NaCl|gas|Белый осадок и шипение
+Al2(SO4)3+NaHCO3||Al2(SO4)3 + 6NaHCO3 → 2Al(OH)3↓ + 6CO2↑ + 3Na2SO4|gas|Белый осадок и шипение
+Ca(HCO3)2+Ca(OH)2||Ca(HCO3)2 + Ca(OH)2 → 2CaCO3↓ + 2H2O|solid|Умягчение воды, выпадает осадок
+Ca(HCO3)2+Na2CO3||Ca(HCO3)2 + Na2CO3 → CaCO3↓ + 2NaHCO3|solid|Умягчение воды, выпадает осадок
+Ca(OH)2+Mg(HCO3)2||Mg(HCO3)2 + 2Ca(OH)2 → Mg(OH)2↓ + 2CaCO3↓ + 2H2O|solid|Выпадают два осадка
+CaSO3+H2O+SO2||CaSO3 + SO2 + H2O → Ca(HSO3)2|color|Осадок растворяется
+BaCO3+CO2+H2O||BaCO3 + CO2 + H2O → Ba(HCO3)2|color|Осадок растворяется
+CO2+H2O+MgCO3||MgCO3 + CO2 + H2O → Mg(HCO3)2|color|Осадок растворяется
+H2O+Na2SO3+SO2||Na2SO3 + SO2 + H2O → 2NaHSO3|color|Образуется гидросульфит
+NaHSO4+NaOH||NaHSO4 + NaOH → Na2SO4 + H2O|color|Нейтрализация
+NaHSO3+NaOH||NaHSO3 + NaOH → Na2SO3 + H2O|color|Нейтрализация
+HCl+NaHSO3||NaHSO3 + HCl → NaCl + SO2↑ + H2O|gas|Выделяется SO2
+HCl+NaHS||NaHS + HCl → NaCl + H2S↑|gas|Запах сероводорода
+BaCl2+NaHSO4||NaHSO4 + BaCl2 → BaSO4↓ + NaCl + HCl|solid|Белый осадок
+Na2CO3+NaHSO4||2NaHSO4 + Na2CO3 → 2Na2SO4 + CO2↑ + H2O|gas|Шипение
+NaHSO4|heat|2NaHSO4 → Na2S2O7 + H2O↑|gas|Образуется дисульфат
+Ca(H2PO4)2+Ca(OH)2||Ca(H2PO4)2 + 2Ca(OH)2 → Ca3(PO4)2↓ + 4H2O|solid|Выпадает белый осадок
+HCl+Na2HPO4||Na2HPO4 + HCl → NaH2PO4 + NaCl|color|Нейтрализация
+HCl+NaH2PO4||NaH2PO4 + HCl → H3PO4 + NaCl|color|Нейтрализация
+Ba3(PO4)2+H2SO4||Ba3(PO4)2 + 3H2SO4 → 3BaSO4↓ + 2H3PO4|solid|Осадок меняется на белый сульфат
+Ag3PO4+HNO3||Ag3PO4 + 3HNO3 → 3AgNO3 + H3PO4|color|Жёлтый осадок растворяется
+Ag2CO3+HNO3||Ag2CO3 + 2HNO3 → 2AgNO3 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+CrCl3+Na3PO4||CrCl3 + Na3PO4 → CrPO4↓ + 3NaCl|solid|Выпадает осадок
+H3PO3+NaOH||H3PO3 + 2NaOH → Na2HPO3 + 2H2O|color|Нейтрализация
+C2H5Br+CH3Br+Na||CH3Br + C2H5Br + 2Na → C3H8 + 2NaBr|color|Смешанная реакция Вюрца
+C6H5Cl+CH3Cl+Na||C6H5Cl + CH3Cl + 2Na → C6H5CH3 + 2NaCl|color|Реакция Вюрца-Фиттига
+C2H5COONa+NaOH|heat|C2H5COONa + NaOH → C2H6↑ + Na2CO3|gas|Сплавление, выделяется этан
+CH3COONa+H2O|electro|2CH3COONa + 2H2O → C2H6↑ + 2CO2↑ + H2↑ + 2NaOH|gas|Реакция Кольбе
+C3H7Br+KOH|heat|C3H7Br + KOH → C3H6↑ + KBr + H2O|gas|Отщепление галогеноводорода
+C2H4+HI||C2H4 + HI → C2H5I|color|Присоединение иодоводорода
+C6H14+Pt|heat|C6H14 → C6H12 + H2↑|gas|Циклизация
+C6H12+Pt|heat|C6H12 → C6H6 + 3H2↑|gas|Ароматизация
+C7H16+Pt|heat|C7H16 → C6H5CH3 + 4H2↑|gas|Ароматизация
+CH4+Ni|heat|CH4 → C + 2H2↑|gas|Разложение метана
+C2H5OH+Al2O3|heat|2C2H5OH → C4H6 + H2↑ + 2H2O↑|gas|Синтез бутадиена по Лебедеву
+C3H7OH+HBr||C3H7OH + HBr → C3H7Br + H2O|color|Образуется бромпропан
+C2H5OH+PCl5||C2H5OH + PCl5 → C2H5Cl + POCl3 + HCl↑|gas|Выделяется хлороводород
+C2H5OH+SOCl2||C2H5OH + SOCl2 → C2H5Cl + SO2↑ + HCl↑|gas|Выделяются газы
+C2H5OH+NH3+Al2O3|heat|C2H5OH + NH3 → C2H5NH2 + H2O↑|gas|Образуется этиламин
+CH3OH+HI||CH3OH + HI → CH3I + H2O|color|Образуется иодметан
+C2H5OH+I2+NaOH||C2H5OH + 4I2 + 6NaOH → CHI3↓ + HCOONa + 5NaI + 5H2O|solid|Жёлтый осадок йодоформа
+C6H5CHO+NaOH||2C6H5CHO + NaOH → C6H5CH2OH + C6H5COONa|color|Реакция Канниццаро
+HCHO+NaOH||2HCHO + NaOH → CH3OH + HCOONa|color|Реакция Канниццаро
+C6H5CHO+O2||2C6H5CHO + O2 → 2C6H5COOH|color|Бензальдегид окисляется на воздухе
+CH3COOH+PCl3||3CH3COOH + PCl3 → 3CH3COCl + H3PO3|color|Образуется хлорангидрид
+CH3COOH+P2O5|heat|2CH3COOH → (CH3CO)2O + H2O|color|Образуется ангидрид
+C2H5OH+C6H5COOH|heat|C6H5COOH + C2H5OH → C6H5COOC2H5 + H2O|color|Запах эфира
+C6H5COOC2H5+NaOH|heat|C6H5COOC2H5 + NaOH → C6H5COONa + C2H5OH|color|Омыление эфира
+C17H35COOH+NaOH||C17H35COOH + NaOH → C17H35COONa + H2O|color|Образуется мыло
+C15H31COOH+NaOH||C15H31COOH + NaOH → C15H31COONa + H2O|color|Образуется мыло
+CaCl2+C17H35COONa||2C17H35COONa + CaCl2 → (C17H35COO)2Ca↓ + 2NaCl|solid|Мыло в жёсткой воде даёт осадок
+C17H35COONa+MgCl2||2C17H35COONa + MgCl2 → (C17H35COO)2Mg↓ + 2NaCl|solid|Мыло в жёсткой воде даёт осадок
+(C17H35COO)3C3H5+H2O|heat|(C17H35COO)3C3H5 + 3H2O → 3C17H35COOH + C3H5(OH)3|color|Гидролиз жира
+C6H5NH3Cl+NaOH||C6H5NH3Cl + NaOH → C6H5NH2 + NaCl + H2O|color|Выделяется анилин
+CH3NH3Cl+NaOH||CH3NH3Cl + NaOH → CH3NH2↑ + NaCl + H2O|gas|Выделяется метиламин
+C6H5NH2+CH3COCl||C6H5NH2 + CH3COCl → C6H5NHCOCH3 + HCl↑|gas|Образуется ацетанилид
+(CH3CO)2O+C6H5NH2||C6H5NH2 + (CH3CO)2O → C6H5NHCOCH3 + CH3COOH|color|Образуется ацетанилид
+C6H5N2Cl+KI||C6H5N2Cl + KI → C6H5I + N2↑ + KCl|gas|Выделяется азот
+Cu(OH)2+NH2CH2COOH||2NH2CH2COOH + Cu(OH)2 → Cu(NH2CH2COO)2 + 2H2O|color|Раствор становится ярко-синим
+HCl+NH2CH2COONa||NH2CH2COONa + HCl → NH2CH2COOH + NaCl|color|Аминокислота освобождается
+ClH3NCH2COOH+NaOH||ClH3NCH2COOH + 2NaOH → NH2CH2COONa + NaCl + 2H2O|color|Нейтрализация
+CH3CH(NH2)COOH+HCl||CH3CH(NH2)COOH + HCl → CH3CH(NH3Cl)COOH|color|Аминокислота проявляет основные свойства
+CH3CH(NH2)COOH+NaOH||CH3CH(NH2)COOH + NaOH → CH3CH(NH2)COONa + H2O|color|Аминокислота проявляет кислотные свойства
+Mg+Hg(NO3)2||Mg + Hg(NO3)2 → Mg(NO3)2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Mg+HgCl2||Mg + HgCl2 → MgCl2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Mg+SnCl2||Mg + SnCl2 → MgCl2 + Sn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mg+CoCl2||Mg + CoCl2 → MgCl2 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mg+CoSO4||Mg + CoSO4 → MgSO4 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mg+Co(NO3)2||Mg + Co(NO3)2 → Mg(NO3)2 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mg+NiCl2||Mg + NiCl2 → MgCl2 + Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mg+Ni(NO3)2||Mg + Ni(NO3)2 → Mg(NO3)2 + Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mg+Fe(NO3)2||Mg + Fe(NO3)2 → Mg(NO3)2 + Fe↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mg+Zn(NO3)2||Mg + Zn(NO3)2 → Mg(NO3)2 + Zn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mg+MnCl2||Mg + MnCl2 → MgCl2 + Mn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Al+Hg(NO3)2||2Al + 3Hg(NO3)2 → 2Al(NO3)3 + 3Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Al+HgCl2||2Al + 3HgCl2 → 2AlCl3 + 3Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Al+SnCl2||2Al + 3SnCl2 → 2AlCl3 + 3Sn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Al+CoCl2||2Al + 3CoCl2 → 2AlCl3 + 3Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Al+CoSO4||2Al + 3CoSO4 → Al2(SO4)3 + 3Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Al+Co(NO3)2||2Al + 3Co(NO3)2 → 2Al(NO3)3 + 3Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Al+NiCl2||2Al + 3NiCl2 → 2AlCl3 + 3Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Al+Ni(NO3)2||2Al + 3Ni(NO3)2 → 2Al(NO3)3 + 3Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Al+Fe(NO3)2||2Al + 3Fe(NO3)2 → 2Al(NO3)3 + 3Fe↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Al+Zn(NO3)2||2Al + 3Zn(NO3)2 → 2Al(NO3)3 + 3Zn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Al+MnCl2||2Al + 3MnCl2 → 2AlCl3 + 3Mn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mn+Hg(NO3)2||Mn + Hg(NO3)2 → Mn(NO3)2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Mn+HgCl2||Mn + HgCl2 → MnCl2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Mn+SnCl2||Mn + SnCl2 → MnCl2 + Sn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mn+CoCl2||Mn + CoCl2 → MnCl2 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mn+CoSO4||Mn + CoSO4 → MnSO4 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mn+Co(NO3)2||Mn + Co(NO3)2 → Mn(NO3)2 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mn+NiCl2||Mn + NiCl2 → MnCl2 + Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mn+Ni(NO3)2||Mn + Ni(NO3)2 → Mn(NO3)2 + Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mn+Fe(NO3)2||Mn + Fe(NO3)2 → Mn(NO3)2 + Fe↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Mn+Zn(NO3)2||Mn + Zn(NO3)2 → Mn(NO3)2 + Zn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Zn+Hg(NO3)2||Zn + Hg(NO3)2 → Zn(NO3)2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Zn+HgCl2||Zn + HgCl2 → ZnCl2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Zn+SnCl2||Zn + SnCl2 → ZnCl2 + Sn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Zn+CoCl2||Zn + CoCl2 → ZnCl2 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Zn+CoSO4||Zn + CoSO4 → ZnSO4 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Zn+Co(NO3)2||Zn + Co(NO3)2 → Zn(NO3)2 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Zn+NiCl2||Zn + NiCl2 → ZnCl2 + Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Zn+Ni(NO3)2||Zn + Ni(NO3)2 → Zn(NO3)2 + Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Zn+Fe(NO3)2||Zn + Fe(NO3)2 → Zn(NO3)2 + Fe↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Fe+Hg(NO3)2||Fe + Hg(NO3)2 → Fe(NO3)2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Fe+HgCl2||Fe + HgCl2 → FeCl2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Fe+SnCl2||Fe + SnCl2 → FeCl2 + Sn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Fe+CoCl2||Fe + CoCl2 → FeCl2 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Fe+CoSO4||Fe + CoSO4 → FeSO4 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Fe+Co(NO3)2||Fe + Co(NO3)2 → Fe(NO3)2 + Co↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Fe+NiCl2||Fe + NiCl2 → FeCl2 + Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Fe+Ni(NO3)2||Fe + Ni(NO3)2 → Fe(NO3)2 + Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Co+CuSO4||Co + CuSO4 → CoSO4 + Cu↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Co+CuCl2||Co + CuCl2 → CoCl2 + Cu↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Co+Cu(NO3)2||Co + Cu(NO3)2 → Co(NO3)2 + Cu↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Co+Hg(NO3)2||Co + Hg(NO3)2 → Co(NO3)2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Co+HgCl2||Co + HgCl2 → CoCl2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Co+AgNO3||Co + 2AgNO3 → Co(NO3)2 + 2Ag↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Co+SnCl2||Co + SnCl2 → CoCl2 + Sn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Co+NiCl2||Co + NiCl2 → CoCl2 + Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Co+NiSO4||Co + NiSO4 → CoSO4 + Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Co+Ni(NO3)2||Co + Ni(NO3)2 → Co(NO3)2 + Ni↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Co+Pb(NO3)2||Co + Pb(NO3)2 → Co(NO3)2 + Pb↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Ni+Hg(NO3)2||Ni + Hg(NO3)2 → Ni(NO3)2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Ni+HgCl2||Ni + HgCl2 → NiCl2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Ni+SnCl2||Ni + SnCl2 → NiCl2 + Sn↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Sn+CuSO4||Sn + CuSO4 → SnSO4 + Cu↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Sn+CuCl2||Sn + CuCl2 → SnCl2 + Cu↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Sn+Cu(NO3)2||Sn + Cu(NO3)2 → Sn(NO3)2 + Cu↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Sn+Hg(NO3)2||Sn + Hg(NO3)2 → Sn(NO3)2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Sn+HgCl2||Sn + HgCl2 → SnCl2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Sn+AgNO3||Sn + 2AgNO3 → Sn(NO3)2 + 2Ag↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Sn+Pb(NO3)2||Sn + Pb(NO3)2 → Sn(NO3)2 + Pb↓|solid|Более активный металл вытесняет менее активный из раствора соли
+Pb+Hg(NO3)2||Pb + Hg(NO3)2 → Pb(NO3)2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Cu+HgCl2||Cu + HgCl2 → CuCl2 + Hg|color|Более активный металл вытесняет менее активный из раствора соли
+Hg+AgNO3||Hg + 2AgNO3 → Hg(NO3)2 + 2Ag↓|solid|Более активный металл вытесняет менее активный из раствора соли
+CrCl3+NaOH||CrCl3 + 3NaOH → Cr(OH)3↓ + 3NaCl|solid|Выпадает осадок гидроксида (серо-зелёный)
+CrCl3+H2O+Na2S||2CrCl3 + 3Na2S + 6H2O → 2Cr(OH)3↓ + 3H2S↑ + 6NaCl|gas|Совместный гидролиз: осадок и запах сероводорода
+CrCl3+H2O+Na2CO3||2CrCl3 + 3Na2CO3 + 3H2O → 2Cr(OH)3↓ + 3CO2↑ + 6NaCl|gas|Совместный гидролиз: осадок и шипение
+CrCl3+AgNO3||CrCl3 + 3AgNO3 → 3AgCl↓ + Cr(NO3)3|solid|Белый творожистый осадок хлорида серебра
+Cr2(SO4)3+NaOH||Cr2(SO4)3 + 6NaOH → 2Cr(OH)3↓ + 3Na2SO4|solid|Выпадает осадок гидроксида (серо-зелёный)
+Cr2(SO4)3+H2O+Na2S||Cr2(SO4)3 + 3Na2S + 6H2O → 2Cr(OH)3↓ + 3H2S↑ + 3Na2SO4|gas|Совместный гидролиз: осадок и запах сероводорода
+Cr2(SO4)3+H2O+Na2CO3||Cr2(SO4)3 + 3Na2CO3 + 3H2O → 2Cr(OH)3↓ + 3CO2↑ + 3Na2SO4|gas|Совместный гидролиз: осадок и шипение
+Cr2(SO4)3+Na3PO4||Cr2(SO4)3 + 2Na3PO4 → 2CrPO4↓ + 3Na2SO4|solid|Выпадает осадок фосфата
+Cr2(SO4)3+BaCl2||Cr2(SO4)3 + 3BaCl2 → 3BaSO4↓ + 2CrCl3|solid|Белый осадок сульфата бария
+Cr(NO3)3+NaOH||Cr(NO3)3 + 3NaOH → Cr(OH)3↓ + 3NaNO3|solid|Выпадает осадок гидроксида (серо-зелёный)
+Cr(NO3)3+H2O+Na2S||2Cr(NO3)3 + 3Na2S + 6H2O → 2Cr(OH)3↓ + 3H2S↑ + 6NaNO3|gas|Совместный гидролиз: осадок и запах сероводорода
+Cr(NO3)3+H2O+Na2CO3||2Cr(NO3)3 + 3Na2CO3 + 3H2O → 2Cr(OH)3↓ + 3CO2↑ + 6NaNO3|gas|Совместный гидролиз: осадок и шипение
+Cr(NO3)3+Na3PO4||Cr(NO3)3 + Na3PO4 → CrPO4↓ + 3NaNO3|solid|Выпадает осадок фосфата
+CoCl2+Na2S||CoCl2 + Na2S → CoS↓ + 2NaCl|solid|Выпадает осадок сульфида
+CoCl2+Na2CO3||CoCl2 + Na2CO3 → CoCO3↓ + 2NaCl|solid|Выпадает осадок карбоната
+CoCl2+Na3PO4||3CoCl2 + 2Na3PO4 → Co3(PO4)2↓ + 6NaCl|solid|Выпадает осадок фосфата
+CoCl2+AgNO3||CoCl2 + 2AgNO3 → 2AgCl↓ + Co(NO3)2|solid|Белый творожистый осадок хлорида серебра
+CoSO4+NaOH||CoSO4 + 2NaOH → Co(OH)2↓ + Na2SO4|solid|Выпадает осадок гидроксида (розовый)
+CoSO4+Na2S||CoSO4 + Na2S → CoS↓ + Na2SO4|solid|Выпадает осадок сульфида
+CoSO4+Na2CO3||CoSO4 + Na2CO3 → CoCO3↓ + Na2SO4|solid|Выпадает осадок карбоната
+CoSO4+Na3PO4||3CoSO4 + 2Na3PO4 → Co3(PO4)2↓ + 3Na2SO4|solid|Выпадает осадок фосфата
+CoSO4+BaCl2||CoSO4 + BaCl2 → BaSO4↓ + CoCl2|solid|Белый осадок сульфата бария
+Co(NO3)2+NaOH||Co(NO3)2 + 2NaOH → Co(OH)2↓ + 2NaNO3|solid|Выпадает осадок гидроксида (розовый)
+Co(NO3)2+Na2S||Co(NO3)2 + Na2S → CoS↓ + 2NaNO3|solid|Выпадает осадок сульфида
+Co(NO3)2+Na2CO3||Co(NO3)2 + Na2CO3 → CoCO3↓ + 2NaNO3|solid|Выпадает осадок карбоната
+Co(NO3)2+Na3PO4||3Co(NO3)2 + 2Na3PO4 → Co3(PO4)2↓ + 6NaNO3|solid|Выпадает осадок фосфата
+SrCl2+Na2CO3||SrCl2 + Na2CO3 → SrCO3↓ + 2NaCl|solid|Выпадает осадок карбоната
+SrCl2+Na3PO4||3SrCl2 + 2Na3PO4 → Sr3(PO4)2↓ + 6NaCl|solid|Выпадает осадок фосфата
+SrCl2+AgNO3||SrCl2 + 2AgNO3 → 2AgCl↓ + Sr(NO3)2|solid|Белый творожистый осадок хлорида серебра
+SrCl2+Na2SO4||SrCl2 + Na2SO4 → SrSO4↓ + 2NaCl|solid|Белый осадок сульфата стронция
+Sr(NO3)2+Na2CO3||Sr(NO3)2 + Na2CO3 → SrCO3↓ + 2NaNO3|solid|Выпадает осадок карбоната
+Sr(NO3)2+Na3PO4||3Sr(NO3)2 + 2Na3PO4 → Sr3(PO4)2↓ + 6NaNO3|solid|Выпадает осадок фосфата
+Sr(NO3)2+Na2SO4||Sr(NO3)2 + Na2SO4 → SrSO4↓ + 2NaNO3|solid|Белый осадок сульфата стронция
+Fe(NO3)2+NaOH||Fe(NO3)2 + 2NaOH → Fe(OH)2↓ + 2NaNO3|solid|Выпадает осадок гидроксида (грязно-зелёный)
+Fe(NO3)2+Na2S||Fe(NO3)2 + Na2S → FeS↓ + 2NaNO3|solid|Выпадает осадок сульфида
+Fe(NO3)2+Na2CO3||Fe(NO3)2 + Na2CO3 → FeCO3↓ + 2NaNO3|solid|Выпадает осадок карбоната
+Fe(NO3)2+Na3PO4||3Fe(NO3)2 + 2Na3PO4 → Fe3(PO4)2↓ + 6NaNO3|solid|Выпадает осадок фосфата
+Hg(NO3)2+Na2S||Hg(NO3)2 + Na2S → HgS↓ + 2NaNO3|solid|Выпадает осадок сульфида
+HgCl2+NaOH||HgCl2 + 2NaOH → HgO↓ + H2O + 2NaCl|solid|Выпадает жёлтый осадок оксида ртути
+HgCl2+Na2S||HgCl2 + Na2S → HgS↓ + 2NaCl|solid|Выпадает осадок сульфида
+SnCl2+Na2S||SnCl2 + Na2S → SnS↓ + 2NaCl|solid|Выпадает осадок сульфида
+CdCl2+NaOH||CdCl2 + 2NaOH → Cd(OH)2↓ + 2NaCl|solid|Выпадает осадок гидроксида (белый)
+CdCl2+Na2S||CdCl2 + Na2S → CdS↓ + 2NaCl|solid|Выпадает осадок сульфида
+CdCl2+Na2CO3||CdCl2 + Na2CO3 → CdCO3↓ + 2NaCl|solid|Выпадает осадок карбоната
+CdCl2+AgNO3||CdCl2 + 2AgNO3 → 2AgCl↓ + Cd(NO3)2|solid|Белый творожистый осадок хлорида серебра
+Cd(NO3)2+NaOH||Cd(NO3)2 + 2NaOH → Cd(OH)2↓ + 2NaNO3|solid|Выпадает осадок гидроксида (белый)
+Cd(NO3)2+Na2S||Cd(NO3)2 + Na2S → CdS↓ + 2NaNO3|solid|Выпадает осадок сульфида
+Cd(NO3)2+Na2CO3||Cd(NO3)2 + Na2CO3 → CdCO3↓ + 2NaNO3|solid|Выпадает осадок карбоната
+CdSO4+NaOH||CdSO4 + 2NaOH → Cd(OH)2↓ + Na2SO4|solid|Выпадает осадок гидроксида (белый)
+CdSO4+Na2S||CdSO4 + Na2S → CdS↓ + Na2SO4|solid|Выпадает осадок сульфида
+CdSO4+Na2CO3||CdSO4 + Na2CO3 → CdCO3↓ + Na2SO4|solid|Выпадает осадок карбоната
+CdSO4+BaCl2||CdSO4 + BaCl2 → BaSO4↓ + CdCl2|solid|Белый осадок сульфата бария
+Co(OH)2+HCl||Co(OH)2 + 2HCl → CoCl2 + 2H2O|color|Осадок растворяется
+Co(OH)2+HNO3||Co(OH)2 + 2HNO3 → Co(NO3)2 + 2H2O|color|Осадок растворяется
+Fe(OH)2+HNO3||Fe(OH)2 + 2HNO3 → Fe(NO3)2 + 2H2O|color|Осадок растворяется
+Cd(OH)2+HCl||Cd(OH)2 + 2HCl → CdCl2 + 2H2O|color|Осадок растворяется
+Cd(OH)2+HNO3||Cd(OH)2 + 2HNO3 → Cd(NO3)2 + 2H2O|color|Осадок растворяется
+Sn(OH)2+HCl||Sn(OH)2 + 2HCl → SnCl2 + 2H2O|color|Осадок растворяется
+Sn(OH)2+HNO3||Sn(OH)2 + 2HNO3 → Sn(NO3)2 + 2H2O|color|Осадок растворяется
+CoCO3+HCl||CoCO3 + 2HCl → CoCl2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+CoCO3+HNO3||CoCO3 + 2HNO3 → Co(NO3)2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+FeCO3+HCl||FeCO3 + 2HCl → FeCl2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+FeCO3+HNO3||FeCO3 + 2HNO3 → Fe(NO3)2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+SrCO3+HCl||SrCO3 + 2HCl → SrCl2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+SrCO3+HNO3||SrCO3 + 2HNO3 → Sr(NO3)2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+CdCO3+HCl||CdCO3 + 2HCl → CdCl2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+CdCO3+HNO3||CdCO3 + 2HNO3 → Cd(NO3)2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+NiCO3+HCl||NiCO3 + 2HCl → NiCl2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+NiCO3+HNO3||NiCO3 + 2HNO3 → Ni(NO3)2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+MnCO3+HCl||MnCO3 + 2HCl → MnCl2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+MnCO3+HNO3||MnCO3 + 2HNO3 → Mn(NO3)2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+PbCO3+HNO3||PbCO3 + 2HNO3 → Pb(NO3)2 + CO2↑ + H2O|gas|Осадок растворяется, шипение
+MnS+HCl||MnS + 2HCl → MnCl2 + H2S↑|gas|Запах сероводорода
+SrO+H2O||SrO + H2O → Sr(OH)2|color|Образуется гидроксид
+SrO+HCl||SrO + 2HCl → SrCl2 + H2O|color|Оксид растворяется
+SrO+CO2||SrO + CO2 → SrCO3↓|solid|Образуется карбонат
+BeO+HCl||BeO + 2HCl → BeCl2 + H2O|color|Оксид растворяется
+Sr(OH)2+HCl||Sr(OH)2 + 2HCl → SrCl2 + 2H2O|color|Нейтрализация
+NaF+H2SO4k|heat|NaF + H2SO4k → NaHSO4 + HF↑|gas|Выделяется фтороводород (ядовит)

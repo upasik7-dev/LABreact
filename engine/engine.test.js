@@ -17,6 +17,14 @@ const look = cond => list => {
 const run = (q, cond = '') => simulate(q, look(cond), { soluble: f => ['NaOH', 'CuSO4', 'Na2SO4', 'Na2CO3'].includes(f) });
 
 function atoms(f) {
+  if (f.includes('·')) {
+    const t = {};
+    f.split('·').forEach((x, i) => {
+      const m = i && /^(\d+)(.*)$/.exec(x), a = atoms(m ? m[2] : x);
+      for (const e in a) t[e] = (t[e] || 0) + a[e] * (m ? Number(m[1]) : 1);
+    });
+    return t;
+  }
   const s = [{}];
   for (const [, el, n, o, c, m] of f.matchAll(/([A-Z][a-z]?)(\d*)|([(\[])|([)\]])(\d*)/g)) {
     const t = s.at(-1);

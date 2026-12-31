@@ -1,0 +1,30 @@
+{
+  "name": "labreact",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "web": "node scripts/build.mjs web",
+    "android:init": "node scripts/build.mjs android && node scripts/configure-native.mjs android && cap add android && npm run android:icons && npm run android",
+    "android:icons": "capacitor-assets generate --android --assetPath resources --iconBackgroundColor \"#0b1222\" --iconBackgroundColorDark \"#0b1222\" --splashBackgroundColor \"#0b1222\" --splashBackgroundColorDark \"#0b1222\"",
+    "android": "node scripts/build.mjs android && cap sync android && node scripts/configure-native.mjs android",
+    "android:aab": "node scripts/build.mjs android --release && cap sync android && node scripts/configure-native.mjs android && cd android && ./gradlew clean bundleRelease",
+    "ios:init": "node scripts/build.mjs ios && node scripts/configure-native.mjs ios && cap add ios && npm run ios:icons && npm run ios",
+    "ios:icons": "capacitor-assets generate --ios --assetPath resources --iconBackgroundColor \"#0b1222\" --iconBackgroundColorDark \"#0b1222\" --splashBackgroundColor \"#0b1222\" --splashBackgroundColorDark \"#0b1222\"",
+    "ios": "node scripts/build.mjs ios && cap sync ios && node scripts/configure-native.mjs ios",
+    "ios:release": "node scripts/build.mjs ios --release && cap sync ios && node scripts/configure-native.mjs ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "~8.7.2",
+    "@capacitor/app": "^8.1.3",
+    "@capacitor/app-launcher": "^8.0.2",
+    "@capacitor/core": "~8.7.2",
+    "@capacitor/filesystem": "^8.1.7",
+    "@capacitor/ios": "~8.7.2",
+    "@capacitor/share": "^8.0.4"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "~8.7.2"
+  }
+}
