@@ -140,6 +140,16 @@ input,select{font-size:16px}
 .eq{font-size:15px}
 .g{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
 }
+.gh{grid-column:1/-1;font-weight:700;font-size:13px;opacity:.85;padding:6px 2px 2px;border-bottom:1px solid #34507d;background:#101d38;position:sticky;top:0;z-index:1}
+#tut{position:fixed;inset:0;z-index:1000;touch-action:none}
+#tut .thole{position:fixed;border:2px solid #5fe0b0;border-radius:10px;box-shadow:0 0 0 200vmax #050a18c4;pointer-events:none;transition:all .2s}
+#tut .tbox{position:fixed;left:10px;right:10px;margin:0 auto;max-width:440px;background:#142340;color:#eaf1ff;border:1px solid #4a6aa8;border-radius:14px;padding:12px 14px;box-shadow:0 8px 30px #000a;max-height:46vh;overflow-y:auto;font-size:14px;line-height:1.4}
+#tut h3{margin:0 0 6px;font-size:17px}
+#tut .tnav{display:flex;gap:8px;align-items:center;margin-top:10px}
+#tut .tnav span{flex:1;text-align:center;opacity:.6;font-size:12px}
+#tut button{min-height:40px}
+body.tutoring .labgrid #stage{position:relative}
+select{max-width:100%}
 </style>
 <style id="store-css">
 .about .fbb,.fb .fbb{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
@@ -563,6 +573,20 @@ for(const f in rest)set(f,rest[f]);
 const acids={C2H5:'Пропионат',C3H7:'Бутират',C4H9:'Валерат'};
 for(const [r,n] of Object.entries(acids)){set(r+'COONa',n+' натрия');set(r+'COONH4',n+' аммония');set('('+r+'COO)2Mg',n+' магния');set('('+r+'COO)2Ca',n+' кальция')}
 globalThis.nameGen=f=>{const n=gen(f);if(n)set(f,n)}}
+// ---- виды веществ: общие для справочника и полок ----
+const SHORT=['Простые вещества','Оксиды и бинарные соединения','Кислоты','Основания и гидроксиды','Соли и комплексы','Углеводороды и галогенопроизводные','Кислородсодержащая органика','Азот, сера, биомолекулы'];
+function kindOf(f){let a;try{a=atoms(f)}catch(e){return 5}const el=Object.keys(a);
+if(el.length==1)return 1;
+const organic=a.C&&(a.H||a.F||a.Cl)&&!/CO3|SCN|^\(NH4\)|^NH4|^[A-Z][a-z]?C2O4/.test(f)||/^\(C\d/.test(f)||f=='NaOOC-COONa';
+if(organic){if(a.N||a.S||/C6H10O5|C12H22|^C5H10O[45]$/.test(f))return 8;return a.O?7:6}
+if(/^H\d?[A-Z]/.test(f)&&!/^H2O2?$/.test(f)&&!f.includes('[')&&!f.includes('NH4'))return 3;
+if(/^[A-Z][a-z]?\(?OH\)?\d?$/.test(f))return 4;
+if(f.includes('·')||f.includes('['))return 5;
+const metal=el.filter(e=>/^(Li|Na|K|Rb|Cs|Be|Mg|Ca|Sr|Ba|Al|Zn|Cd|Hg|Cu|Ag|Au|Fe|Co|Ni|Mn|Cr|Mo|W|V|Ti|Sn|Pb|Bi|Sb)$/.test(e));
+if(!metal.length&&!/NH4|N2H5/.test(f))return 2;
+if(metal.length==1&&el.length==2&&a.O)return 2;
+if(metal.length&&el.every(e=>metal.includes(e)||/^(N|P|C|Si|H|B)$/.test(e)))return 2;
+return 5}
 // ---- волны реакций (waves/*.txt): реагенты|условие|уравнение|эффект|наблюдение ----
 const CONC={HNO3k:'HNO3',H2SO4k:'H2SO4',HClk:'HCl'};
 // правки строк из волн: null — не добавлять; массив — заменить ключ, условие или уравнение
@@ -582,7 +606,12 @@ newReaction(k,c,eq,fx,obs);WAVE_ROWS.push(k+'|'+c)}
 // в справочник: то, чего там не было
 {const known=new Set(DB.s.map(x=>x[3])),all=new Set(WAVE_ROWS.flatMap(x=>ALL[x][0].split(/ → | \+ /).map(t=>t.trim().replace(/^\d+(?=[A-Z(\[])/,'').replace(/[↓↑]/g,''))));
 all.forEach(nameGen);
-for(const f of all)if(!known.has(f)&&NAME[f])DB.s.push(['11. Вещества из новых реакций',String(NAME[f]).split(' / ')[0],f.replace(/(?<=[A-Za-z)\]])\d+/g,n=>[...n].map(d=>'₀₁₂₃₄₅₆₇₈₉'[d]).join('')),f])}
+const num=t=>parseInt(t),title={};for(const x of DB.s)title[num(x[0])]??=x[0];
+for(const f of all)if(!known.has(f)&&NAME[f])DB.s.push([title[kindOf(f)],String(NAME[f]).split(' / ')[0],f.replace(/(?<=[A-Za-z)\]])\d+/g,n=>[...n].map(d=>'₀₁₂₃₄₅₆₇₈₉'[d]).join('')),f]);
+// каждое новое вещество стоит в своём разделе; число в названии раздела пересчитано
+DB.s.sort((a,b)=>num(a[0])-num(b[0]));
+const count={};for(const x of DB.s)count[num(x[0])]=(count[num(x[0])]||0)+1;
+for(const x of DB.s){const n=num(x[0]);x[0]=title[n].replace(/\s—\s\d+$/,'')+' — '+count[n]}}
 // концентрированная кислота ведёт себя как обычная, если для неё нет своей реакции.
 // Металлы с HNO3 и H2SO4 (конц.) — только по своим строкам: здесь пассивация.
 function concFallback(list,find){const k=list.find(f=>CONC[f]);if(!k)return null;
@@ -1088,7 +1117,11 @@ fxAt(e,{c:last&&(e=='color'?col:(ppt||col)),gas:last&&last.gas,gf:last&&last.gas
 if(last){setTimeout(()=>{fxAt('ok',{gold:steps.some(x=>GOLD[x.key+'|'+x.r.rc])||isNew,check:done});if(cond=='cool')fxAt('snow');sfx(isNew||done?'new':'ok')},550);toast(done?'✅ Задание выполнено!':unk?'Наблюдения записаны в блокнот':isNew?'🧪 Новое открытие!':fsub(shown));checkAwards()}}
 let sec='',query='',tool='';
 function pick(){const q=query.toLowerCase(),need=f=>TASKS[task]?+TASKS[task][2][0].split('+').includes(f):0,L=LABS[LAB];const list=st.hard&&(sec||q)?DB.s.filter(x=>(!L.sec||L.sec.test(x[0]))&&(!sec||sec=='*'||x[0]==sec)&&(x[1]+' '+x[3]).toLowerCase().includes(q)).map(x=>[x[3],x[1],reagColor(x[3])]):qList(LAB).filter(x=>(x[0]+' '+x[1]).toLowerCase().includes(q)).sort((a,b)=>need(b[0])-need(a[0]));
-$('pick').innerHTML=list.filter(s=>okF(s[0])).map(s=>`<button onclick="addB('${s[0]}')" title="Поставить бутылку на стол"><i style="background:${s[2]}"></i><b>${esc(showF(s[0]))}</b><br>${esc(String(s[1]).split(' / ')[0])}${B.some(b=>b.f==s[0])?' ✓':''}</button>`).join('')||'Ничего не найдено'}
+const one=s=>`<button onclick="addB('${s[0]}')" title="Поставить бутылку на стол"><i style="background:${s[2]}"></i><b>${esc(showF(s[0]))}</b><br>${esc(String(s[1]).split(' / ')[0])}${B.some(b=>b.f==s[0])?' ✓':''}</button>`;
+const shown=list.filter(s=>okF(s[0])),first=shown.filter(s=>need(s[0])),rest=shown.filter(s=>!need(s[0])),kind=f=>parseInt(SEC[f])||kindOf(f);
+const groups=(LAB=='org'?[6,7,8,1,2,3,4,5]:[1,2,3,4,5,6,7,8]).map(n=>[SHORT[n-1],rest.filter(s=>kind(s[0])==n)]);
+if(first.length)groups.unshift(['🎯 Для задания',first]);
+$('pick').innerHTML=groups.filter(g=>g[1].length).map(([t,l])=>`<div class="gh">${t} · ${l.length}</div>`+l.map(one).join('')).join('')||'Ничего не найдено'}
 const toLab=f=>{tab='Лаборатория';addB(f)};
 const GROUPS=[['🏠','Главная',['Меню']],['🧪','Лаборатория',['Лаборатория']],['🎯','Задания',['Задания']],['🏆','Мои успехи',['Открытия','Награды','История']],['📚','Библиотека',['Справочник','Вещества','Приборы','Реакции']],['⚙️','Настройки',['Настройки']]];
 function menu(){const g=GROUPS.find(x=>x[2].includes(tab));return '<div class="top"><b>LABreact</b><span class="rk" onclick="go(\'Награды\')">'+RANKS[rankIdx()][1]+'</span>'+btn(st.hard?'🎓 Сложный режим':'🌱 Простой режим','mode()')+'</div><div class="main">'+GROUPS.map(x=>btn(`<span>${x[0]}</span>${x[1]}`,`go('${x[2][0]}')`,x==g)).join('')+'</div>'+(g[2].length>1?'<div class="sub">'+g[2].map(t=>btn(t,`go('${t}')`,t==tab)).join('')+'</div>':'')}
@@ -1179,10 +1212,13 @@ return `<div class="card"><input placeholder="🔎 Поиск по справо�
 const btn=(t,a,on)=>`<button class="${on?'on':''}" onclick="${a}">${t}</button>`;
 const card=h=>`<div class="card">${h}</div>`;
 function list(){const sc=$('sec').value,q=$('q').value.toLowerCase(),data=tab=='Вещества'?DB.s:tab=='Приборы'?DB.e:DB.r;
-$('out').innerHTML=data.filter(x=>(!sc||x[0]==sc)&&x.join(' ').toLowerCase().includes(q)).slice(0,100).map(x=>{
+$('out').innerHTML=data.filter(x=>(!sc||x[0]==sc)&&x.join(' ').toLowerCase().includes(q)).slice(0,dlim).map(x=>{
 if(tab=='Вещества'){const f=x[3];return card(`<b>${esc(x[1])}</b> <span class="dim">${esc(x[2]||'')}</span> ${okF(f)?btn('🧴 На стол',`toLab('${f}')`):''}<details><summary>Свойства и внешний вид</summary>${okF(f)?propsHTML(f):''}</details>`)}
 if(tab=='Приборы'){const i=DB.e.indexOf(x);return card(`<b>${esc(x[1])}</b>${devFn(x[1])?' <span class="gold-t">⚙ рабочий</span>':''}<br><span class="dim">${esc(x[2]||'')}</span><br>${btn('🧰 На стол в лабораторию',`toDev(${i})`)}`)}
-return card(`<b>${esc(x[1])}</b><br>${esc(x[2]||'')}`)}).join('')}
+return card(`<b>${esc(x[1])}</b><br>${esc(x[2]||'')}`)}).join('');
+const total=data.filter(x=>(!sc||x[0]==sc)&&x.join(' ').toLowerCase().includes(q)).length;
+if(total>dlim)$('out').insertAdjacentHTML('beforeend',btn(`Показать ещё (${total-dlim})`,'dlim+=100;list()'))}
+let dlim=100;
 
 function draw(){keep();render();$('m').insertAdjacentHTML('afterbegin',tip());theme();document.body.dataset.g=GROUPS.findIndex(x=>x[2].includes(tab))}
 function render(){
@@ -1201,11 +1237,11 @@ m.innerHTML=bar+`<div class="dim" style="margin:2px 4px 8px">${esc(L.d)}</div>`+
 <div class="panel"><b>▶ Опыт</b>${btn('▶ Запустить','run()',1)}${btn('Очистить стол',"ask('Убрать всё со стола?',clearTable)")}</div>
 <div class="shelfw"><div class="panel"><b>🧴 Реактивы: ${esc(L.n)}</b><span class="dim">нажмите, чтобы поставить бутылку на стол</span></div>
 <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px"><select style="display:${st.hard?'':'none'};max-width:100%" id="ls" onchange="sec=this.value;pick()"><option value="">★ Быстрый набор</option><option value="*">Все вещества лаборатории</option>${secs.map(x=>`<option ${x==sec?'selected':''}>${esc(x)}</option>`).join('')}</select><input id="lq" placeholder="Поиск вещества" value="${esc(query)}" oninput="query=this.value;pick()"></div><div class="g" id="pick"></div></div></div></div><button class="fab on" onclick="run();$('stage').scrollIntoView({block:'nearest'})">▶ Запустить</button>`;if(sec=='*')$('ls').value='*';pick();devList()}
-else if(tab=='Задания'){const l=TASKS.map((t,i)=>[t,i]).filter(([t])=>(st.hard||easy(t))&&(tlab=='all'||(tlab=='new'?t[2].every(k=>NEWKEYS.has(k.split('+').sort().join('+')+'|'+t[3])):labOf(t)==tlab))&&(disp(t)+' '+t[0]).toLowerCase().includes(q2.toLowerCase()));
+else if(tab=='Задания'){const l=TASKS.map((t,i)=>[t,i]).filter(([t])=>(st.hard||easy(t))&&(tlab=='all'||labOf(t)==tlab)&&(disp(t)+' '+t[0]).toLowerCase().includes(q2.toLowerCase()));
 l.sort((a,b)=>!!b[0][4]-!!a[0][4]);
 m.innerHTML=card(`<h2>Задания: выполнено ${st.done.length} из ${TASKS.length}</h2>${st.hard?'Сложный режим: все задания. Подсказки со способами спрятаны под спойлером.':'Условия заданий скрыты: подсказка со способами выполнения открывается кнопкой.'}<br><input placeholder="Поиск и Enter" value="${esc(q2)}" onchange="q2=this.value;lim=40;draw()">`)
 +card(`<h3>🕵️ Определи неизвестное вещество</h3><span class="dim">Получите пробирку с образцом и определите его приборами и реакциями. Решено: ${st.unkN||0}</span><br>${[1,2,3].map(x=>btn(LVN[x],`newUnknown(${x})`)).join('')}`)
-+'<div class="labtabs">'+[['all','Все'],['new','✨ Новые'],['inorg','⚗️ Неорганика'],['org','🧬 Органика']].map(x=>btn(x[1],`tlab='${x[0]}';lim=40;draw()`,tlab==x[0])).join('')+'</div>'
++'<div class="labtabs">'+[['all','Все'],['inorg','⚗️ Неорганика'],['org','🧬 Органика']].map(x=>btn(x[1],`tlab='${x[0]}';lim=40;draw()`,tlab==x[0])).join('')+'</div>'
 +l.slice(0,lim).map(([t,i])=>(t[4]?gold:card)(`${st.done.includes(t[0])?'✅':'⬜'} <b>${esc(disp(t))}</b> <span class="dim">${LABS[labOf(t)].ic}</span> ${btn('Взять',`takeTask(${i})`)}${ways(t)}`)).join('')+(l.length>lim?btn('Показать ещё',"lim+=40;draw()"):'')}
 else if(tab=='Награды'){const n=solved(),ri=rankIdx(),nx=RANKS[ri+1];
 m.innerHTML=card(`<h2>${RANKS[ri][1]}</h2>Решено задач: <b>${n}</b> (неизвестных веществ: ${st.unkN||0}) · Открытий: <b>${Object.keys(st.found).length}</b>${nx?`<div class="bar"><i style="width:${(n-RANKS[ri][0])/(nx[0]-RANKS[ri][0])*100}%"></i></div>До звания «${nx[1]}» осталось задач: ${nx[0]-n}`:'<br>Высшее звание достигнуто!'}`)
@@ -1220,14 +1256,58 @@ tg=(k,t,inv)=>`<label class="tg"><input type="checkbox" ${(inv?st[k]!==false:st[
 m.innerHTML=card(`<h3>🔊 Звук и музыка</h3>${slider('vol','🔈','Общая громкость',0,1,.01)}${slider('mus','🎵','Музыка',0,1,.01)}${slider('snd','🧪','Звуки опытов',0,1,.01)}Мелодия <select onchange="st.track=this.value;music(true);save()">${Object.keys(TRACKS).map(x=>`<option ${x==st.track?'selected':''}>${x}</option>`).join('')}</select>${tg('mm','Выключить музыку')}${tg('sm','Выключить звуки опытов')}${btn('▶ Проверить звук',"sfx('ok')")}<div class="dim">Клавиша M: выключить и включить весь звук.</div>`)
 +card(`<h3>🎮 Управление</h3>Способ работы с бутылками и приборами<br><select onchange="st.ctl=this.value;save();toast('Сохранено')"><option value="both" ${st.ctl=='both'?'selected':''}>Нажатие и перетаскивание (рекомендуется)</option><option value="tap" ${st.ctl=='tap'?'selected':''}>Только нажатие (удобно на телефоне)</option><option value="drag" ${st.ctl=='drag'?'selected':''}>Только перетаскивание (на ПК)</option></select>${slider('size','🔍','Размер предметов на столе',70,140,5)}${tg('snap','Привязка к сетке при перемещении')}${tg('vib','Вибрация на телефоне',1)}<div class="dim">Клавиши: Пробел — запустить, Delete — убрать сосуд, 1–4 — выбрать сосуд.</div>`)
 +card(`<h3>🎨 Вид</h3>Фон лаборатории <select onchange="st.theme=this.value;save();draw()">${Object.keys(THEMES).map(x=>`<option ${x==(st.theme||'День')?'selected':''}>${x}</option>`).join('')}</select>${tg('hints','Встроенные подсказки',1)}`)
-+card(`<h3>💾 Данные</h3>${btn('⬇ Скачать игру',"download()")} ${btn('Установить как приложение',"inst?inst.prompt():ask('Откройте игру по ссылке и выберите в меню браузера «Добавить на главный экран»',()=>{})")}<br><br>${btn('Сохранить прогресс в файл',"exportP()")} <label class="filebtn">Загрузить прогресс<input type="file" accept=".json,application/json" hidden onchange="importP(this)"></label><br><br>${btn('Сбросить настройки',"ask('Вернуть настройки звука и управления по умолчанию?',()=>{Object.assign(st,{ctl:'both',vol:.8,mus:.4,snd:.8,mm:false,sm:false,track:'Спокойная',snap:false,size:100,vib:true,hints:true,theme:'День'});vols();music(true)})")} ${btn('Сбросить прогресс',"ask('Вы уверены, что хотите сбросить прогресс?',()=>{st.done=[];st.log=[];st.found={}})")}`)}
-else{const data=tab=='Вещества'?DB.s:tab=='Приборы'?DB.e:DB.r;m.innerHTML=`<input id="q" placeholder="Поиск" oninput="list()"> <select id="sec" onchange="list()" style="max-width:100%"><option value="">Все разделы</option>${[...new Set(data.map(x=>x[0]))].map(x=>`<option>${x}</option>`).join('')}</select><div id="out"></div>`;list()}}
++card(`<h3>🎓 Обучение</h3>${btn('▶ Пройти обучение заново',"tutStart()")}`)+card(`<h3>💾 Данные</h3>${btn('⬇ Скачать игру',"download()")} ${btn('Установить как приложение',"inst?inst.prompt():ask('Откройте игру по ссылке и выберите в меню браузера «Добавить на главный экран»',()=>{})")}<br><br>${btn('Сохранить прогресс в файл',"exportP()")} <label class="filebtn">Загрузить прогресс<input type="file" accept=".json,application/json" hidden onchange="importP(this)"></label><br><br>${btn('Сбросить настройки',"ask('Вернуть настройки звука и управления по умолчанию?',()=>{Object.assign(st,{ctl:'both',vol:.8,mus:.4,snd:.8,mm:false,sm:false,track:'Спокойная',snap:false,size:100,vib:true,hints:true,theme:'День'});vols();music(true)})")} ${btn('Сбросить прогресс',"ask('Вы уверены, что хотите сбросить прогресс?',()=>{st.done=[];st.log=[];st.found={}})")}`)}
+else{const data=tab=='Вещества'?DB.s:tab=='Приборы'?DB.e:DB.r;m.innerHTML=`<input id="q" placeholder="Поиск" oninput="dlim=100;list()"> <select id="sec" onchange="dlim=100;list()" style="max-width:100%"><option value="">Все разделы</option>${[...new Set(data.map(x=>x[0]))].map(x=>`<option>${x}</option>`).join('')}</select><div id="out"></div>`;list()}}
 onpointerdown=()=>{ctx();if(!musOn){musOn=true;vols();music()}};
 addEventListener('pointermove',pmove);addEventListener('pointerup',pup);addEventListener('pointercancel',pup);
 addEventListener('dragstart',e=>{if(e.target.tagName=='IMG')e.preventDefault()});
 addEventListener('contextmenu',e=>{if(e.target.closest&&e.target.closest('.obj'))e.preventDefault()});
 addEventListener('keydown',onKey);
 addEventListener('visibilitychange',()=>{if(AC)document.hidden?AC.suspend():AC.resume()});
+// ---- обучение: показывается новичку, пропускается, повторяется из настроек ----
+const qs=s=>document.querySelector(s),panel=t=>[...document.querySelectorAll('.panel')].find(p=>p.querySelector('b')?.textContent.includes(t));
+const TUT=[
+['Меню',null,'👋 Добро пожаловать в LABreact','Это виртуальная химическая лаборатория. За пару минут покажем, где что находится. Обучение можно пропустить и пройти позже из настроек.'],
+['Меню',()=>qs('nav .main'),'Разделы игры','Главная, лаборатория, задания, успехи, библиотека и настройки. Переключайтесь между ними этими кнопками.'],
+['Меню',()=>qs('.top button'),'Простой и сложный режим','В простом режиме задания и полки короче. В сложном открываются все задания и все вещества.'],
+['Меню',()=>qs('.top .rk'),'Ваше звание','Растёт вместе с числом решённых задач. Нажатие открывает награды.'],
+['Лаборатория',()=>qs('.labtabs'),'Три лаборатории','Неорганическая, органическая и аналитическая. У каждой свои вещества и приборы.'],
+['Лаборатория',()=>qs('#stage'),'Лабораторный стол','Здесь стоят посуда, бутылки и приборы. Нажмите на бутылку или перетащите её на сосуд, чтобы налить порцию.'],
+['Лаборатория',()=>qs('.shelfw'),'Полка с реактивами','Вещества разложены по видам. Нажатие ставит бутылку на стол. Нужное можно найти поиском по названию или формуле.'],
+['Лаборатория',()=>panel('Посуда'),'Посуда','Добавьте колбу, стакан или пробирку, слейте содержимое или уберите сосуд.'],
+['Лаборатория',()=>panel('Воздействие'),'Воздействие','Горелка, лёд, электролиз или свет. Многие реакции идут только при нужном условии.'],
+['Лаборатория',()=>panel('Приборы'),'Приборы','Первое нажатие ставит прибор на стол, второе применяет его: например, измеряет температуру или pH.'],
+['Лаборатория',()=>qs('.dvp summary'),'Каталог приборов','Полный список оборудования: можно посмотреть и поставить на стол.'],
+['Лаборатория',()=>{const f=qs('.fab');return f&&getComputedStyle(f).display!='none'?f:panel('Опыт')},'Запуск опыта','«Запустить» проводит реакцию. Появятся уравнения, наблюдения и остатки в сосуде. Если реакция не идёт, игра подскажет почему. «Очистить стол» убирает всё.'],
+['Задания',()=>qs('#m .card:not(.tip)'),'Задания','Возьмите задание и выполните его в лаборатории с нужными веществами и условием. Здесь есть поиск и счётчик выполненных.'],
+['Задания',()=>qs('#m .labtabs'),'Неорганика и органика','Фильтр заданий. Выше есть игра «Определи неизвестное вещество»: изучите образец приборами и реакциями.'],
+['Открытия',()=>qs('nav .sub'),'Мои успехи','Открытия хранят найденные реакции, награды показывают значки и звания, история показывает ваши действия.'],
+['Справочник',()=>qs('nav .sub'),'Библиотека','Справочник с таблицами и правилами, каталоги веществ, приборов и реакций. Вещество можно отправить сразу на стол.'],
+['Настройки',()=>qs('#m .card:not(.tip)'),'Настройки','Звук и музыка, способ управления, размер предметов, фон лаборатории и подсказки. Ниже сохранение и загрузка прогресса.'],
+['Настройки',()=>[...document.querySelectorAll('#m .card')].find(c=>c.textContent.includes('Пройти обучение')),'Готово!','Пройти обучение заново можно этой кнопкой. Удачных опытов!']];
+let tutI=0;
+function tutStart(){tutEnd(true);tutI=0;document.body.classList.add('tutoring');
+const d=document.createElement('div');d.id='tut';d.innerHTML='<div class="thole"></div><div class="tbox"></div>';
+d.onclick=e=>{const a=e.target.closest('[data-a]')?.dataset.a;if(a=='skip')tutEnd();if(a=='next'){tutI++;tutShow()}if(a=='back'){tutI--;tutShow()}};
+d.addEventListener('wheel',e=>{if(!e.target.closest('.tbox'))e.preventDefault()},{passive:false});
+document.body.appendChild(d);tutShow()}
+function tutEnd(restart){const d=$('tut');if(!d)return;d.remove();document.body.classList.remove('tutoring');if(restart)return;st.tut=1;save();go('Меню')}
+function tutShow(){const d=$('tut');if(!d)return;if(tutI>=TUT.length)return tutEnd();
+const [t,find,title,text]=TUT[tutI],i=tutI;if(tab!=t)go(t);
+d.querySelector('.tbox').innerHTML=`<h3>${title}</h3><div>${text}</div><div class="tnav"><button data-a="skip">${i==TUT.length-1?'Закрыть':'Пропустить'}</button><span>${i+1} / ${TUT.length}</span>${i?'<button data-a="back">Назад</button>':''}<button class="on" data-a="next">${i==TUT.length-1?'Играть':'Далее'}</button></div>`;
+setTimeout(()=>{if(i==tutI)tutPlace(find&&find(),true)},300)}
+function tutPlace(el,scroll){const d=$('tut');if(!d)return;const h=d.querySelector('.thole'),b=d.querySelector('.tbox');
+b.style.top=b.style.bottom='auto';
+if(!el){h.style.cssText='left:50%;top:50%;width:0;height:0;border:0';b.style.top=Math.max(10,(innerHeight-b.offsetHeight)/2)+'px';return}
+if(scroll)el.scrollIntoView({block:el.offsetHeight>innerHeight*.4?'start':'center'});
+const r=el.getBoundingClientRect(),low=r.top+Math.min(r.height,innerHeight*.5)/2>innerHeight/2;
+if(low)b.style.top='10px';else b.style.bottom='calc(10px + env(safe-area-inset-bottom))';
+const br=b.getBoundingClientRect(),top=Math.max(2,low?Math.max(r.top-4,br.bottom+8):r.top-4),bot=Math.min(innerHeight-2,low?r.bottom+4:Math.min(r.bottom+4,br.top-8));
+h.style.cssText=`left:${Math.max(2,r.left-4)}px;top:${top}px;width:${Math.min(innerWidth-4,r.width+8)}px;height:${Math.max(0,bot-top)}px`}
+addEventListener('resize',()=>{if($('tut'))tutPlace(TUT[tutI][1]&&TUT[tutI][1](),true)});
+// пока идёт обучение, клавиши игры не срабатывают
+addEventListener('keydown',e=>{if(!$('tut'))return;e.stopImmediatePropagation();if(e.key=='Escape')tutEnd()},true);
+function tutAuto(){if(!st.tut&&!st.done.length&&!Object.keys(st.found||{}).length)tutStart()}
 /*STORE-BEGIN*/
 /* Общий код для всех платформ: об авторе, обратная связь, ссылки */
 const CFG={"appId":"io.github.upasik7dev.labreact","appName":"LABreact","version":"1.0.0","build":1,"authorName":"upasik7-dev","githubProfile":"https://github.com/upasik7-dev","telegram":"https://t.me/Goper123456","email":"vitalijgus23@gmail.com","githubRepo":"https://github.com/upasik7-dev/LABreact","privacyUrl":"https://upasik7-dev.github.io/LABreact/privacy","privacyUrlEn":"https://upasik7-dev.github.io/LABreact/privacy-en","boostyUrl":"https://boosty.to/umar.goper"},PLATFORM='web';
@@ -1300,7 +1380,7 @@ if(NATIVE){
   /* системная кнопка «Назад» на Android */
   PL.App.addListener('backButton',()=>{
     const md=document.getElementById('modal');
-    if(md)md.remove();else if(tab!='Меню')go('Меню');else PL.App.exitApp();
+    if(document.getElementById('tut'))tutEnd();else if(md)md.remove();else if(tab!='Меню')go('Меню');else PL.App.exitApp();
   });
   /* <a download> в WebView не работает: сохраняем файл через системное «Поделиться» */
   exportP=async()=>{
@@ -1317,5 +1397,5 @@ const donateButton=()=>lrButton('💛 Поддержать проект на Boo
 
 const lrRender=render;render=function(){lrRender();lrDecorate(donateButton)};
 /*STORE-END*/
-initStage();checkAwards(true);draw();
+initStage();checkAwards(true);draw();tutAuto();
 </script></html>

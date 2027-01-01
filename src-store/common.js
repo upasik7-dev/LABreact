@@ -69,7 +69,7 @@ if(NATIVE){
   /* системная кнопка «Назад» на Android */
   PL.App.addListener('backButton',()=>{
     const md=document.getElementById('modal');
-    if(md)md.remove();else if(tab!='Меню')go('Меню');else PL.App.exitApp();
+    if(document.getElementById('tut'))tutEnd();else if(md)md.remove();else if(tab!='Меню')go('Меню');else PL.App.exitApp();
   });
   /* <a download> в WebView не работает: сохраняем файл через системное «Поделиться» */
   exportP=async()=>{
